@@ -1,0 +1,107 @@
+browser: Chrome/157.0.8103.39 (real Chrome on Windows, headless, driven through the DevTools protocol)
+W3C PURE-EN dir=ltr width=251 (smallest 197, largest 251 that keep the wrap) text="hello world hello world again more" len=34 wrap: space 23 hangs on line 1, line 2 starts at 24
+W3C PURE-EN dir=ltr geometry: box=[60.0, 20.0, 321.0, 90.0] content edges=[65.0, 316.0] line-1 letters=[65.0, 261.8] hanging space rect=[261.8, 267.3] (top 29.0) line-1 y=40.0
+W3C PURE-EN dir=ltr click end side, in the padding (2 px inside the border box) x=319.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C PURE-EN dir=ltr click end side, 1 px inside the content edge x=315.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C PURE-EN dir=ltr click 3 px beyond the outer edge of the hanging space x=270.3 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C PURE-EN dir=ltr click the outer quarter of the hanging space x=266.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C PURE-EN dir=ltr click the inner quarter of the hanging space x=263.2 -> a=23 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3C PURE-EN dir=ltr click start side, 1 px inside the content edge x=66.0 -> a=0 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3C PURE-EN dir=ltr reference: End from line 1 (click at 2) -> a=24
+W3C PURE-EN dir=rtl width=251 (smallest 197, largest 251 that keep the wrap) text="hello world hello world again more" len=34 wrap: space 23 hangs on line 1, line 2 starts at 24
+W3C PURE-EN dir=rtl geometry: box=[60.0, 20.0, 321.0, 90.0] content edges=[65.0, 316.0] line-1 letters=[119.2, 316.0] hanging space rect=[113.7, 119.2] (top 29.0) line-1 y=40.0
+W3C PURE-EN dir=rtl click end side, in the padding (2 px inside the border box) x=62.0 -> a=23 ; then Home -> 23 ; (fresh) then End -> 23  => -
+W3C PURE-EN dir=rtl click end side, 1 px inside the content edge x=66.0 -> a=23 ; then Home -> 23 ; (fresh) then End -> 23  => -
+W3C PURE-EN dir=rtl click 3 px beyond the outer edge of the hanging space x=110.7 -> a=23 ; then Home -> 23 ; (fresh) then End -> 23  => -
+W3C PURE-EN dir=rtl click the outer quarter of the hanging space x=115.0 -> a=23 ; then Home -> 23 ; (fresh) then End -> 23  => -
+W3C PURE-EN dir=rtl click the inner quarter of the hanging space x=117.8 -> a=24 ; then Home -> 23 ; (fresh) then End -> 23  => unclear
+W3C PURE-EN dir=rtl click start side, 1 px inside the content edge x=315.0 -> a=23 ; then Home -> 23 ; (fresh) then End -> 23  => -
+W3C PURE-EN dir=rtl reference: End from line 1 (click at 2) -> a=23
+W3C PURE-AR dir=rtl width=200 (smallest 167, largest 200 that keep the wrap) text="مرحبا بالعالم مرحبا بالعالم اليوم جميل" len=38 wrap: space 27 hangs on line 1, line 2 starts at 28
+W3C PURE-AR dir=rtl geometry: box=[60.0, 20.0, 270.0, 90.0] content edges=[65.0, 265.0] line-1 letters=[98.9, 265.0] hanging space rect=[93.3, 98.9] (top 29.0) line-1 y=40.0
+W3C PURE-AR dir=rtl click end side, in the padding (2 px inside the border box) x=62.0 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C PURE-AR dir=rtl click end side, 1 px inside the content edge x=66.0 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C PURE-AR dir=rtl click 3 px beyond the outer edge of the hanging space x=90.3 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C PURE-AR dir=rtl click the outer quarter of the hanging space x=94.7 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C PURE-AR dir=rtl click the inner quarter of the hanging space x=97.5 -> a=27 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3C PURE-AR dir=rtl click start side, 1 px inside the content edge x=264.0 -> a=0 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3C PURE-AR dir=rtl reference: End from line 1 (click at 2) -> a=28
+W3C PURE-AR dir=ltr width=200 (smallest 167, largest 200 that keep the wrap) text="مرحبا بالعالم مرحبا بالعالم اليوم جميل" len=38 wrap: space 27 hangs on line 1, line 2 starts at 28
+W3C PURE-AR dir=ltr geometry: box=[60.0, 20.0, 270.0, 90.0] content edges=[65.0, 265.0] line-1 letters=[65.0, 231.1] hanging space rect=[231.1, 236.7] (top 29.0) line-1 y=40.0
+W3C PURE-AR dir=ltr click end side, in the padding (2 px inside the border box) x=268.0 -> a=27 ; then Home -> 27 ; (fresh) then End -> 27  => -
+W3C PURE-AR dir=ltr click end side, 1 px inside the content edge x=264.0 -> a=27 ; then Home -> 27 ; (fresh) then End -> 27  => -
+W3C PURE-AR dir=ltr click 3 px beyond the outer edge of the hanging space x=239.7 -> a=27 ; then Home -> 27 ; (fresh) then End -> 27  => -
+W3C PURE-AR dir=ltr click the outer quarter of the hanging space x=235.3 -> a=27 ; then Home -> 27 ; (fresh) then End -> 27  => -
+W3C PURE-AR dir=ltr click the inner quarter of the hanging space x=232.5 -> a=28 ; then Home -> 27 ; (fresh) then End -> 27  => unclear
+W3C PURE-AR dir=ltr click start side, 1 px inside the content edge x=66.0 -> a=27 ; then Home -> 27 ; (fresh) then End -> 27  => -
+W3C PURE-AR dir=ltr reference: End from line 1 (click at 2) -> a=27
+W3C S1 all-Latin line then Arabic dir=rtl geometry: box=[60.0, 20.0, 281.0, 90.0] content edges=[65.0, 276.0] line-1 letters=[79.2, 276.0] hanging space rect=[73.7, 79.2] (top 29.0) line-1 y=40.0
+W3C S1 all-Latin line then Arabic dir=rtl click end side, in the padding (2 px inside the border box) x=62.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S1 all-Latin line then Arabic dir=rtl click end side, 1 px inside the content edge x=66.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S1 all-Latin line then Arabic dir=rtl click 3 px beyond the outer edge of the hanging space x=70.7 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S1 all-Latin line then Arabic dir=rtl click the outer quarter of the hanging space x=75.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S1 all-Latin line then Arabic dir=rtl click the inner quarter of the hanging space x=77.8 -> a=23 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3C S1 all-Latin line then Arabic dir=rtl click start side, 1 px inside the content edge x=275.0 -> a=0 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3C S1 all-Latin line then Arabic dir=rtl reference: End from line 1 (click at 2) -> a=24
+W3C S1 all-Latin line then Arabic dir=ltr geometry: box=[60.0, 20.0, 281.0, 90.0] content edges=[65.0, 276.0] line-1 letters=[65.0, 261.8] hanging space rect=[261.8, 267.3] (top 29.0) line-1 y=40.0
+W3C S1 all-Latin line then Arabic dir=ltr click end side, in the padding (2 px inside the border box) x=279.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S1 all-Latin line then Arabic dir=ltr click end side, 1 px inside the content edge x=275.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S1 all-Latin line then Arabic dir=ltr click 3 px beyond the outer edge of the hanging space x=270.3 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S1 all-Latin line then Arabic dir=ltr click the outer quarter of the hanging space x=265.9 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S1 all-Latin line then Arabic dir=ltr click the inner quarter of the hanging space x=263.2 -> a=23 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3C S1 all-Latin line then Arabic dir=ltr click start side, 1 px inside the content edge x=66.0 -> a=0 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3C S1 all-Latin line then Arabic dir=ltr reference: End from line 1 (click at 2) -> a=24
+W3C S2 Latin-Arabic-Latin line then Arabic dir=rtl geometry: box=[60.0, 20.0, 271.0, 90.0] content edges=[65.0, 266.0] line-1 letters=[79.3, 266.0] hanging space rect=[73.7, 79.3] (top 29.0) line-1 y=40.0
+W3C S2 Latin-Arabic-Latin line then Arabic dir=rtl click end side, in the padding (2 px inside the border box) x=62.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S2 Latin-Arabic-Latin line then Arabic dir=rtl click end side, 1 px inside the content edge x=66.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S2 Latin-Arabic-Latin line then Arabic dir=rtl click 3 px beyond the outer edge of the hanging space x=70.7 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S2 Latin-Arabic-Latin line then Arabic dir=rtl click the outer quarter of the hanging space x=75.1 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S2 Latin-Arabic-Latin line then Arabic dir=rtl click the inner quarter of the hanging space x=77.9 -> a=23 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3C S2 Latin-Arabic-Latin line then Arabic dir=rtl click start side, 1 px inside the content edge x=265.0 -> a=0 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3C S2 Latin-Arabic-Latin line then Arabic dir=rtl reference: End from line 1 (click at 2) -> a=24
+W3C S2 Latin-Arabic-Latin line then Arabic dir=ltr geometry: box=[60.0, 20.0, 271.0, 90.0] content edges=[65.0, 266.0] line-1 letters=[65.0, 251.7] hanging space rect=[251.7, 257.3] (top 29.0) line-1 y=40.0
+W3C S2 Latin-Arabic-Latin line then Arabic dir=ltr click end side, in the padding (2 px inside the border box) x=269.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S2 Latin-Arabic-Latin line then Arabic dir=ltr click end side, 1 px inside the content edge x=265.0 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S2 Latin-Arabic-Latin line then Arabic dir=ltr click 3 px beyond the outer edge of the hanging space x=260.3 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S2 Latin-Arabic-Latin line then Arabic dir=ltr click the outer quarter of the hanging space x=255.9 -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3C S2 Latin-Arabic-Latin line then Arabic dir=ltr click the inner quarter of the hanging space x=253.1 -> a=23 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3C S2 Latin-Arabic-Latin line then Arabic dir=ltr click start side, 1 px inside the content edge x=66.0 -> a=0 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3C S2 Latin-Arabic-Latin line then Arabic dir=ltr reference: End from line 1 (click at 2) -> a=24
+W3C S1m all-Arabic line then Latin dir=ltr width=187 (smallest 167, largest 187 that keep the wrap) text="مرحبا بالعالم مرحبا بالعالم hi there" len=36 wrap: space 27 hangs on line 1, line 2 starts at 28
+W3C S1m all-Arabic line then Latin dir=ltr geometry: box=[60.0, 20.0, 257.0, 90.0] content edges=[65.0, 252.0] line-1 letters=[65.0, 231.1] hanging space rect=[231.1, 236.7] (top 29.0) line-1 y=40.0
+W3C S1m all-Arabic line then Latin dir=ltr click end side, in the padding (2 px inside the border box) x=255.0 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C S1m all-Arabic line then Latin dir=ltr click end side, 1 px inside the content edge x=251.0 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C S1m all-Arabic line then Latin dir=ltr click 3 px beyond the outer edge of the hanging space x=239.7 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C S1m all-Arabic line then Latin dir=ltr click the outer quarter of the hanging space x=235.3 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C S1m all-Arabic line then Latin dir=ltr click the inner quarter of the hanging space x=232.5 -> a=27 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3C S1m all-Arabic line then Latin dir=ltr click start side, 1 px inside the content edge x=66.0 -> a=0 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3C S1m all-Arabic line then Latin dir=ltr reference: End from line 1 (click at 2) -> a=28
+W3C S1m all-Arabic line then Latin dir=rtl width=187 (smallest 167, largest 187 that keep the wrap) text="مرحبا بالعالم مرحبا بالعالم hi there" len=36 wrap: space 27 hangs on line 1, line 2 starts at 28
+W3C S1m all-Arabic line then Latin dir=rtl geometry: box=[60.0, 20.0, 257.0, 90.0] content edges=[65.0, 252.0] line-1 letters=[85.9, 252.0] hanging space rect=[80.4, 85.9] (top 29.0) line-1 y=40.0
+W3C S1m all-Arabic line then Latin dir=rtl click end side, in the padding (2 px inside the border box) x=62.0 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C S1m all-Arabic line then Latin dir=rtl click end side, 1 px inside the content edge x=66.0 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C S1m all-Arabic line then Latin dir=rtl click 3 px beyond the outer edge of the hanging space x=77.4 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C S1m all-Arabic line then Latin dir=rtl click the outer quarter of the hanging space x=81.8 -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3C S1m all-Arabic line then Latin dir=rtl click the inner quarter of the hanging space x=84.5 -> a=27 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3C S1m all-Arabic line then Latin dir=rtl click start side, 1 px inside the content edge x=251.0 -> a=0 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3C S1m all-Arabic line then Latin dir=rtl reference: End from line 1 (click at 2) -> a=28
+W3C S2m Arabic-Latin-Arabic line then Latin dir=ltr width=192 (smallest 173, largest 192 that keep the wrap) text="مرحبا hello بالعالم مرحبا hi there" len=34 wrap: space 25 hangs on line 1, line 2 starts at 26
+W3C S2m Arabic-Latin-Arabic line then Latin dir=ltr geometry: box=[60.0, 20.0, 262.0, 90.0] content edges=[65.0, 257.0] line-1 letters=[65.0, 236.4] hanging space rect=[236.4, 241.9] (top 29.0) line-1 y=40.0
+W3C S2m Arabic-Latin-Arabic line then Latin dir=ltr click end side, in the padding (2 px inside the border box) x=260.0 -> a=26 ; then Home -> 0 ; (fresh) then End -> 26  => line 1 (upstream: drawn at the end of line 1)
+W3C S2m Arabic-Latin-Arabic line then Latin dir=ltr click end side, 1 px inside the content edge x=256.0 -> a=26 ; then Home -> 0 ; (fresh) then End -> 26  => line 1 (upstream: drawn at the end of line 1)
+W3C S2m Arabic-Latin-Arabic line then Latin dir=ltr click 3 px beyond the outer edge of the hanging space x=244.9 -> a=26 ; then Home -> 0 ; (fresh) then End -> 26  => line 1 (upstream: drawn at the end of line 1)
+W3C S2m Arabic-Latin-Arabic line then Latin dir=ltr click the outer quarter of the hanging space x=240.5 -> a=26 ; then Home -> 0 ; (fresh) then End -> 26  => line 1 (upstream: drawn at the end of line 1)
+W3C S2m Arabic-Latin-Arabic line then Latin dir=ltr click the inner quarter of the hanging space x=237.8 -> a=25 ; then Home -> 0 ; (fresh) then End -> 26  => -
+W3C S2m Arabic-Latin-Arabic line then Latin dir=ltr click start side, 1 px inside the content edge x=66.0 -> a=0 ; then Home -> 0 ; (fresh) then End -> 26  => -
+W3C S2m Arabic-Latin-Arabic line then Latin dir=ltr reference: End from line 1 (click at 2) -> a=26
+W3C S2m Arabic-Latin-Arabic line then Latin dir=rtl width=192 (smallest 173, largest 192 that keep the wrap) text="مرحبا hello بالعالم مرحبا hi there" len=34 wrap: space 25 hangs on line 1, line 2 starts at 26
+W3C S2m Arabic-Latin-Arabic line then Latin dir=rtl geometry: box=[60.0, 20.0, 262.0, 90.0] content edges=[65.0, 257.0] line-1 letters=[85.6, 257.0] hanging space rect=[80.1, 85.6] (top 29.0) line-1 y=40.0
+W3C S2m Arabic-Latin-Arabic line then Latin dir=rtl click end side, in the padding (2 px inside the border box) x=62.0 -> a=26 ; then Home -> 0 ; (fresh) then End -> 26  => line 1 (upstream: drawn at the end of line 1)
+W3C S2m Arabic-Latin-Arabic line then Latin dir=rtl click end side, 1 px inside the content edge x=66.0 -> a=26 ; then Home -> 0 ; (fresh) then End -> 26  => line 1 (upstream: drawn at the end of line 1)
+W3C S2m Arabic-Latin-Arabic line then Latin dir=rtl click 3 px beyond the outer edge of the hanging space x=77.1 -> a=26 ; then Home -> 0 ; (fresh) then End -> 26  => line 1 (upstream: drawn at the end of line 1)
+W3C S2m Arabic-Latin-Arabic line then Latin dir=rtl click the outer quarter of the hanging space x=81.5 -> a=26 ; then Home -> 0 ; (fresh) then End -> 26  => line 1 (upstream: drawn at the end of line 1)
+W3C S2m Arabic-Latin-Arabic line then Latin dir=rtl click the inner quarter of the hanging space x=84.2 -> a=25 ; then Home -> 0 ; (fresh) then End -> 26  => -
+W3C S2m Arabic-Latin-Arabic line then Latin dir=rtl click start side, 1 px inside the content edge x=256.0 -> a=0 ; then Home -> 0 ; (fresh) then End -> 26  => -
+W3C S2m Arabic-Latin-Arabic line then Latin dir=rtl reference: End from line 1 (click at 2) -> a=26
+REF398C-OK
+REF398C-END

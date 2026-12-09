@@ -1,0 +1,24 @@
+browser: Chrome/158.0.8127.37 (real Chrome on Windows, headless, driven through the DevTools protocol)
+
+=== P2) S3 again, typing only, with a box that only GROWS (its height is never reset while typing) ===
+  caret at the end, panel at the top, type one letter : caret 2215 -> 2216 ; outer scrollTop 0 -> 636 (max 649)
+  caret at the end, panel at the top, type a long sentence : caret 2215 -> 2465 ; outer scrollTop 0 -> 649 (max 703)
+  caret at the end, panel at the top, Enter : caret 2215 -> 2216 ; outer scrollTop 0 -> 654 (max 667)
+  caret at the end, panel at the top, paste-like insert of three lines : caret 2215 -> 2220 ; outer scrollTop 0 -> 649 (max 685)
+  caret at the start, panel at the bottom, type one letter : caret 0 -> 1 ; outer scrollTop 649 -> 4 (max 649)
+  caret at the start, panel at the bottom, type a long sentence : caret 0 -> 250 ; outer scrollTop 649 -> 58 (max 703)
+  caret at the start, panel at the bottom, Enter : caret 0 -> 1 ; outer scrollTop 649 -> 22 (max 667)
+  caret at the start, panel at the bottom, paste-like insert of three lines : caret 0 -> 5 ; outer scrollTop 649 -> 40 (max 685)
+  caret in the middle (1100), panel at the top, type one letter : caret 1100 -> 1101 ; outer scrollTop 0 -> 186 (max 649)
+  caret in the middle (1100), panel at the top, type a long sentence : caret 1100 -> 1350 ; outer scrollTop 0 -> 258 (max 703)
+  caret in the middle (1100), panel at the top, Enter : caret 1100 -> 1101 ; outer scrollTop 0 -> 204 (max 649)
+  caret in the middle (1100), panel at the top, paste-like insert of three lines : caret 1100 -> 1105 ; outer scrollTop 0 -> 222 (max 667)
+  caret in the middle (1100), panel at the bottom, type one letter : caret 1100 -> 1101 ; outer scrollTop 649 -> 436 (max 649)
+  caret in the middle (1100), panel at the bottom, type a long sentence : caret 1100 -> 1350 ; outer scrollTop 649 -> 508 (max 703)
+  caret in the middle (1100), panel at the bottom, Enter : caret 1100 -> 1101 ; outer scrollTop 649 -> 454 (max 649)
+  caret in the middle (1100), panel at the bottom, paste-like insert of three lines : caret 1100 -> 1105 ; outer scrollTop 649 -> 472 (max 667)
+  caret at the end, panel at the top, six words typed one after another (caret@scroll/max): 2232@636/649 2249@636/649 2266@636/649 2283@649/667 2300@654/667 2317@654/667
+PART-P2-DONE
+
+C403D-OK
+C403D-END

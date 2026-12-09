@@ -1,0 +1,46 @@
+browser: Chrome/158.0.8127.37 (real Chrome on Windows, headless, driven through the DevTools protocol)
+
+=== E1B) caret x for every offset (strict red test), lines with brackets / several runs ===
+  --- the smiley sentence, ltr: "lol :) مرحبا :( شكرا" (006C 006F 006C 0020 003A 0029 0020 0645 0631 062D 0628 0627 0020 003A 0028 0020 0634 0643 0631 0627)
+      glyph x-ranges: 0:[25,30.34] 1:[30.33,43.69] 2:[43.67,49.02] 3:[49,55.69] 4:[55.67,62.36] 5:[62.34,70.34] 6:[70.33,77.02] 7:[179.72,189.19] 8:[167.98,179.72] 9:[155.27,168] 10:[149.41,155.28] 11:[143.91,149.42] 12:[137.23,143.91] 13:[130.56,137.25] 14:[122.58,130.58] 15:[115.91,122.58] 16:[103.17,115.92] 17:[93.7,103.17] 18:[81.98,93.72] 19:[77.02,81.98]
+      caret x for every offset (offset:x): 0:25 1:30 2:43 3:49 4:55 5:62 6:70 7:77 8:179 9:167 10:155 11:149 12:143 13:137 14:130 15:122 16:115 17:103 18:93 19:81 20:189
+      press 60 px beyond the line end (x=249.2) -> offset 20 ; caret drawn x=189 (y 25..51, 1 px wide) ; ink x[25,189.19]
+      End -> offset 20 ; caret drawn x=189 (y 25..51, 1 px wide)
+  --- the smiley sentence, rtl: "lol :) مرحبا :( شكرا" (006C 006F 006C 0020 003A 0029 0020 0645 0631 062D 0628 0627 0020 003A 0028 0020 0634 0643 0631 0627)
+      glyph x-ranges: 0:[600.98,606.33] 1:[606.31,619.67] 2:[619.66,625] 3:[594.31,600.98] 4:[587.64,594.33] 5:[579.66,587.66] 6:[572.98,579.66] 7:[563.53,573] 8:[551.8,563.53] 9:[539.08,551.81] 10:[533.22,539.09] 11:[527.72,533.23] 12:[521.05,527.72] 13:[514.38,521.06] 14:[506.39,514.39] 15:[499.72,506.39] 16:[486.98,499.73] 17:[477.52,486.98] 18:[465.8,477.53] 19:[460.83,465.8]
+      caret x for every offset (offset:x): 0:624 1:606 2:619 3:600 4:594 5:587 6:579 7:572 8:563 9:551 10:539 11:533 12:527 13:521 14:514 15:506 16:499 17:486 18:477 19:465 20:460
+      press 60 px beyond the line end (x=400.8) -> offset 20 ; caret drawn x=460 (y 25..51, 1 px wide) ; ink x[460.83,625]
+      End -> offset 20 ; caret drawn x=460 (y 25..51, 1 px wide)
+  --- ltr ending with Arabic: "abc مرحبا" (0061 0062 0063 0020 0645 0631 062D 0628 0627)
+      glyph x-ranges: 0:[25,38.36] 1:[38.34,51.7] 2:[51.69,63.7] 3:[63.69,70.38] 4:[106.19,115.66] 5:[94.45,106.19] 6:[81.73,94.47] 7:[75.88,81.75] 8:[70.38,75.89]
+      caret x for every offset (offset:x): 0:25 1:38 2:51 3:63 4:70 5:106 6:94 7:81 8:75 9:115
+      press 60 px beyond the line end (x=175.7) -> offset 9 ; caret drawn x=115 (y 25..51, 1 px wide) ; ink x[25,115.66]
+      End -> offset 9 ; caret drawn x=115 (y 25..51, 1 px wide)
+  --- rtl, English then a number: "مرحبا World 50 عالم" (0645 0631 062D 0628 0627 0020 0057 006F 0072 006C 0064 0020 0035 0030 0020 0639 0627 0644 0645)
+      glyph x-ranges: 0:[615.53,625] 1:[603.81,615.55] 2:[591.09,603.81] 3:[585.23,591.11] 4:[579.72,585.25] 5:[573.06,579.73] 6:[477.45,499.67] 7:[499.67,513.03] 8:[513.02,521.02] 9:[521,526.34] 10:[526.34,539.7] 11:[539.69,546.36] 12:[546.36,559.72] 13:[559.7,573.06] 14:[470.78,477.45] 15:[458.16,470.8] 16:[452.66,458.17] 17:[447.69,452.66] 18:[439.58,447.69]
+      caret x for every offset (offset:x): 0:624 1:615 2:603 3:591 4:585 5:579 6:573 7:499 8:513 9:521 10:526 11:539 12:546 13:559 14:477 15:470 16:458 17:452 18:447 19:439
+      press 60 px beyond the line end (x=379.6) -> offset 19 ; caret drawn x=439 (y 25..51, 1 px wide) ; ink x[439.58,625]
+      End -> offset 19 ; caret drawn x=439 (y 25..51, 1 px wide)
+  --- rtl, Arabic-Indic number: "عندي ٥٠ ريال" (0639 0646 062F 064A 0020 0665 0660 0020 0631 064A 0627 0644)
+      glyph x-ranges: 0:[612.38,625] 1:[606.52,612.39] 2:[598.42,606.53] 3:[583.09,598.42] 4:[576.44,583.11] 5:[551.19,563.81] 6:[563.8,576.44] 7:[544.5,551.19] 8:[537.17,544.52] 9:[529.84,537.19] 10:[522.52,529.86] 11:[515.2,522.53]
+      caret x for every offset (offset:x): 0:624 1:612 2:606 3:598 4:583 5:576 6:563 7:551 8:544 9:537 10:529 11:522 12:515
+      press 60 px beyond the line end (x=455.2) -> offset 12 ; caret drawn x=515 (y 25..51, 1 px wide) ; ink x[515.2,625]
+      End -> offset 12 ; caret drawn x=515 (y 25..51, 1 px wide)
+  --- ltr, Arabic with a number inside: "abc عندي 50 ريال xyz" (0061 0062 0063 0020 0639 0646 062F 064A 0020 0035 0030 0020 0631 064A 0627 0644 0020 0078 0079 007A)
+      glyph x-ranges: 0:[25,38.36] 1:[38.34,51.7] 2:[51.69,63.7] 3:[63.69,70.38] 4:[169,181.63] 5:[163.14,169.02] 6:[155.05,163.16] 7:[139.72,155.05] 8:[133.06,139.73] 9:[106.36,119.72] 10:[119.7,133.06] 11:[99.67,106.36] 12:[92.34,99.69] 13:[85.02,92.36] 14:[77.69,85.03] 15:[70.38,77.7] 16:[181.63,188.3] 17:[188.28,200.3] 18:[200.28,212.3] 19:[212.28,224.3]
+      caret x for every offset (offset:x): 0:25 1:38 2:51 3:63 4:70 5:169 6:163 7:155 8:139 9:106 10:119 11:133 12:99 13:92 14:85 15:77 16:181 17:188 18:200 19:212 20:224
+      press 60 px beyond the line end (x=284.3) -> offset 20 ; caret drawn x=224 (y 25..51, 1 px wide) ; ink x[25,224.3]
+      End -> offset 20 ; caret drawn x=224 (y 25..51, 1 px wide)
+PART-E1B-DONE
+
+=== E8B) Ctrl+Z / Ctrl+Y and the view, read again 300 ms later ===
+  own-scroll box: typed x at the END, view then put at the top : Ctrl+Z scrollTop 0 -> 0 (at once) -> 0 (300 ms later) ; caret 951 -> 950 ; length 951 -> 950
+  own-scroll box: typed x at the END, view then put at the top : then Ctrl+Y scrollTop 0 -> 0 (300 ms later) ; caret 950 -> 951 ; length 950 -> 951
+  own-scroll box: typed x at the START, view then put at the bottom : Ctrl+Z scrollTop 380 -> 380 (at once) -> 380 (300 ms later) ; caret 1 -> 0 ; length 951 -> 950
+  own-scroll box: typed x at the START, view then put at the bottom : then Ctrl+Y scrollTop 380 -> 380 (300 ms later) ; caret 0 -> 1 ; length 950 -> 951
+  own-scroll box, for comparison: caret at the END, view at the top, type x : scrollTop 0 -> 375
+  own-scroll box: deleted a selection at the end, view put at the top, Ctrl+Z : scrollTop 0 -> 0 ; selection [910,950]
+PART-E8B-DONE
+
+C403E-OK
+C403E-END

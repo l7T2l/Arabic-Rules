@@ -1,0 +1,96 @@
+browser: Chrome/158.0.8127.37 (real Chrome on Windows, headless, driven through the DevTools protocol)
+
+=== P) S3: a growing text box inside an outer scrolling panel (444 x 267): does the OUTER panel follow the caret ===
+  text length 2215 ; outer scrollHeight 916 clientHeight 267 (max scroll 649) ; the box's own scrollTop 0
+  caret at the end, panel at the top, type one letter : caret 2215 -> [2216,2216] ; outer scrollTop 0 -> 0 (max 649)   <- the panel did not move
+  caret at the end, panel at the top, ArrowRight : caret 2215 -> [2214,2214] ; outer scrollTop 0 -> 636 (max 649)
+  caret at the end, panel at the top, ArrowUp : caret 2215 -> [2149,2149] ; outer scrollTop 0 -> 618 (max 649)
+  caret at the end, panel at the top, Home : caret 2215 -> [2194,2194] ; outer scrollTop 0 -> 636 (max 649)
+  caret at the end, panel at the top, Backspace : caret 2215 -> [2214,2214] ; outer scrollTop 0 -> 636 (max 649)
+  caret at the end, panel at the top, Delete : caret 2215 -> [2215,2215] ; outer scrollTop 0 -> 636 (max 649)
+  caret at the end, panel at the top, Enter : caret 2215 -> [2216,2216] ; outer scrollTop 0 -> 654 (max 667)
+  caret at the end, panel at the top, Shift+ArrowRight : caret 2215 -> [2214,2215] ; outer scrollTop 0 -> 636 (max 649)
+  caret at the end, panel at the top, Ctrl+ArrowRight : caret 2215 -> [2208,2208] ; outer scrollTop 0 -> 636 (max 649)
+  caret at the end, panel at the top, Ctrl+Home : caret 2215 -> [0,0] ; outer scrollTop 0 -> 0 (max 649)   <- the panel did not move
+  caret at the end, panel at the top, Ctrl+End : caret 2215 -> [2215,2215] ; outer scrollTop 0 -> 0 (max 649)   <- the panel did not move
+  caret at the start, panel at the bottom, type one letter : caret 0 -> [1,1] ; outer scrollTop 649 -> 0 (max 649)
+  caret at the start, panel at the bottom, ArrowLeft : caret 0 -> [1,1] ; outer scrollTop 649 -> 4 (max 649)
+  caret at the start, panel at the bottom, ArrowDown : caret 0 -> [66,66] ; outer scrollTop 649 -> 22 (max 649)
+  caret at the start, panel at the bottom, End : caret 0 -> [66,66] ; outer scrollTop 649 -> 4 (max 649)
+  caret at the start, panel at the bottom, Delete : caret 0 -> [0,0] ; outer scrollTop 649 -> 0 (max 649)
+  caret at the start, panel at the bottom, Backspace : caret 0 -> [0,0] ; outer scrollTop 649 -> 4 (max 649)
+  caret at the start, panel at the bottom, Shift+ArrowLeft : caret 0 -> [0,1] ; outer scrollTop 649 -> 4 (max 649)
+  caret at the start, panel at the bottom, Ctrl+End : caret 0 -> [2215,2215] ; outer scrollTop 649 -> 649 (max 649)   <- the panel did not move
+  caret at the start, panel at the bottom, Ctrl+Home : caret 0 -> [0,0] ; outer scrollTop 649 -> 649 (max 649)   <- the panel did not move
+  caret at the start, ArrowDown x22 (caret@outer scrollTop): 66@0 88@0 154@0 176@0 242@0 264@0 330@0 352@0 418@0 440@0 506@0 528@0 594@0 616@6 682@24 704@42 770@60 792@78 859@96 881@114 948@132 970@150
+  caret at the end, ArrowUp x22 (caret@outer scrollTop): 2149@649 2126@649 2060@649 2037@649 1971@649 1948@649 1882@649 1859@649 1793@649 1770@649 1704@649 1681@649 1615@649 1592@634 1526@616 1503@598 1437@580 1414@562 1348@544 1325@526 1259@508 1236@490
+PART-P-DONE
+
+=== Q) S3: auto-scroll of the OUTER panel while the button is held above / below it (every animation frame) ===
+  the outer panel on the page: x[20.0,466.0] y[320.0,589.0] ; max scroll 649 ; start scroll 324
+  plain press, 1 px above the panel (start scroll 324, selection [1147,1147]) : frames 46 ; last frame [765, 0, 35, 1147]
+        scroll steps (time:change): 66ms:-22 82ms:-22 99ms:-22 116ms:-22 132ms:-22 149ms:-22 166ms:-22 183ms:-22 199ms:-22 216ms:-22 232ms:-22 249ms:-22 265ms:-22 282ms:-22 299ms:-16
+        selection on some frames: 26ms:[1005,1147]@324 116ms:[651,1147]@236 216ms:[299,1147]@104 317ms:[35,1147]@0 415ms:[35,1147]@0 515ms:[35,1147]@0 615ms:[35,1147]@0 717ms:[35,1147]@0
+  plain press, 10 px above the panel (start scroll 324, selection [1147,1147]) : frames 46 ; last frame [744, 0, 35, 1147]
+        scroll steps (time:change): 46ms:-31 62ms:-31 79ms:-31 95ms:-31 112ms:-31 128ms:-31 145ms:-31 162ms:-31 179ms:-31 195ms:-31 212ms:-14
+        selection on some frames: 1ms:[1147,1147]@324 95ms:[563,1147]@200 195ms:[87,1147]@14 295ms:[35,1147]@0 395ms:[35,1147]@0 494ms:[35,1147]@0 594ms:[35,1147]@0 695ms:[35,1147]@0
+  plain press, 40 px above the panel (start scroll 324, selection [1147,1147]) : frames 46 ; last frame [746, 0, 35, 1147]
+        scroll steps (time:change): 47ms:-61 64ms:-61 80ms:-61 97ms:-61 114ms:-61 131ms:-19
+        selection on some frames: 0ms:[1147,1147]@324 97ms:[263,1147]@80 198ms:[35,1147]@0 297ms:[35,1147]@0 396ms:[35,1147]@0 496ms:[35,1147]@0 596ms:[35,1147]@0 696ms:[35,1147]@0
+  plain press, 120 px above the panel (start scroll 324, selection [1147,1147]) : frames 46 ; last frame [749, 0, 35, 1147]
+        scroll steps (time:change): 51ms:-141 67ms:-141 84ms:-42
+        selection on some frames: 2ms:[1147,1147]@324 100ms:[35,1147]@0 200ms:[35,1147]@0 300ms:[35,1147]@0 400ms:[35,1147]@0 502ms:[35,1147]@0 600ms:[35,1147]@0 701ms:[35,1147]@0
+  plain press, 1 px below the panel (start scroll 324, selection [1147,1147]) : frames 45 ; last frame [739, 649, 1147, 2215]
+        scroll steps (time:change): 40ms:+23 57ms:+23 73ms:+23 90ms:+23 107ms:+23 123ms:+23 140ms:+23 157ms:+23 173ms:+23 190ms:+23 207ms:+23 223ms:+23 241ms:+23 257ms:+23 273ms:+3
+        selection on some frames: 8ms:[1147,1272]@324 107ms:[1147,1681]@439 207ms:[1147,2037]@577 306ms:[1147,2215]@649 406ms:[1147,2215]@649 506ms:[1147,2215]@649 606ms:[1147,2215]@649 706ms:[1147,2215]@649
+  plain press, 10 px below the panel (start scroll 324, selection [1147,1147]) : frames 46 ; last frame [752, 649, 1147, 2215]
+        scroll steps (time:change): 53ms:+32 69ms:+32 86ms:+32 103ms:+32 120ms:+32 136ms:+32 153ms:+32 169ms:+32 186ms:+32 203ms:+32 219ms:+5
+        selection on some frames: 3ms:[1147,1147]@324 103ms:[1147,1717]@452 203ms:[1147,2215]@644 303ms:[1147,2215]@649 402ms:[1147,2215]@649 502ms:[1147,2215]@649 602ms:[1147,2215]@649 702ms:[1147,2215]@649
+  plain press, 40 px below the panel (start scroll 324, selection [1147,1147]) : frames 45 ; last frame [740, 649, 1147, 2215]
+        scroll steps (time:change): 42ms:+62 58ms:+62 74ms:+62 91ms:+62 108ms:+62 124ms:+15
+        selection on some frames: 9ms:[1147,1272]@324 108ms:[1147,2162]@634 223ms:[1147,2215]@649 307ms:[1147,2215]@649 407ms:[1147,2215]@649 507ms:[1147,2215]@649 607ms:[1147,2215]@649 707ms:[1147,2215]@649
+  plain press, 120 px below the panel (start scroll 324, selection [1147,1147]) : frames 45 ; last frame [741, 649, 1147, 2215]
+        scroll steps (time:change): 43ms:+142 58ms:+142 75ms:+41
+        selection on some frames: 11ms:[1147,1272]@324 108ms:[1147,2215]@649 208ms:[1147,2215]@649 308ms:[1147,2215]@649 408ms:[1147,2215]@649 508ms:[1147,2215]@649 607ms:[1147,2215]@649 707ms:[1147,2215]@649
+  double-click, 10 px above the panel (start scroll 324, selection [1147,1148]) : frames 45 ; last frame [744, 0, 31, 1148]
+        scroll steps (time:change): 46ms:-31 61ms:-31 78ms:-31 95ms:-31 111ms:-31 128ms:-31 145ms:-31 161ms:-31 178ms:-31 195ms:-31 212ms:-14
+        selection on some frames: 14ms:[1002,1148]@324 111ms:[471,1148]@169 212ms:[31,1148]@0 311ms:[31,1148]@0 411ms:[31,1148]@0 511ms:[31,1148]@0 611ms:[31,1148]@0 710ms:[31,1148]@0
+  double-click, 10 px below the panel (start scroll 324, selection [1147,1148]) : frames 46 ; last frame [751, 649, 1147, 2215]
+        scroll steps (time:change): 53ms:+32 69ms:+32 86ms:+32 103ms:+32 119ms:+32 136ms:+32 153ms:+32 170ms:+32 186ms:+32 202ms:+32 219ms:+5
+        selection on some frames: 2ms:[1147,1148]@324 103ms:[1147,1721]@452 202ms:[1147,2215]@644 302ms:[1147,2215]@649 402ms:[1147,2215]@649 502ms:[1147,2215]@649 602ms:[1147,2215]@649 702ms:[1147,2215]@649
+  triple-click, 10 px above the panel (start scroll 324, selection [1059,1148]) : frames 45 ; last frame [748, 0, 0, 1148]
+        scroll steps (time:change): 50ms:-31 66ms:-31 83ms:-31 99ms:-31 116ms:-31 133ms:-31 149ms:-31 166ms:-31 183ms:-31 199ms:-31 217ms:-14
+        selection on some frames: 18ms:[970,1148]@324 116ms:[440,1148]@169 217ms:[0,1148]@0 316ms:[0,1148]@0 416ms:[0,1148]@0 515ms:[0,1148]@0 615ms:[0,1148]@0 715ms:[0,1148]@0
+  plain press, pointer INSIDE the panel, -3 px above the panel (start scroll 324, selection [1147,1147]) : frames 45 ; last frame [743, 0, 35, 1147]
+        scroll steps (time:change): 44ms:-18 60ms:-18 78ms:-18 94ms:-18 111ms:-18 127ms:-18 144ms:-18 160ms:-18 177ms:-18 193ms:-18 210ms:-18 228ms:-18 244ms:-18 260ms:-18 277ms:-18 294ms:-18 310ms:-18 327ms:-18
+        selection on some frames: 12ms:[1005,1147]@324 111ms:[615,1147]@234 210ms:[351,1147]@126 310ms:[87,1147]@18 410ms:[35,1147]@0 510ms:[35,1147]@0 610ms:[35,1147]@0 710ms:[35,1147]@0
+  plain press, pointer INSIDE the panel, -12 px above the panel (start scroll 324, selection [1147,1147]) : frames 45 ; last frame [743, 0, 35, 1147]
+        scroll steps (time:change): 44ms:-9 61ms:-9 77ms:-9 94ms:-9 110ms:-9 127ms:-9 144ms:-9 161ms:-9 178ms:-9 194ms:-9 211ms:-9 227ms:-9 244ms:-9 261ms:-9 277ms:-9 294ms:-9 311ms:-9 327ms:-9 344ms:-9 360ms:-9 377ms:-9 394ms:-9 411ms:-9 427ms:-9 444ms:-9 460ms:-9 477ms:-9 494ms:-9 510ms:-9 527ms:-9 ...
+        selection on some frames: 12ms:[1005,1147]@324 110ms:[739,1147]@279 211ms:[615,1147]@225 311ms:[475,1147]@171 411ms:[351,1147]@117 510ms:[211,1147]@63 610ms:[87,1147]@9 710ms:[35,1147]@0
+  plain press, pointer INSIDE the panel, -24 px above the panel (start scroll 324, selection [1147,1147]) : frames 45 ; last frame [742, 324, 880, 1147]
+        scroll steps (time:change): (none)
+        selection on some frames: 10ms:[1005,1147]@324 109ms:[880,1147]@324 209ms:[880,1147]@324 309ms:[880,1147]@324 408ms:[880,1147]@324 508ms:[880,1147]@324 608ms:[880,1147]@324 708ms:[880,1147]@324
+PART-Q-DONE
+
+=== R) S3: presses on half-visible lines ; the wheel while the button is held ===
+  a press 3 px above the bottom edge (a partly visible line) : outer scroll 9 -> 9 (button down) -> 9 (released) ; caret 703
+  a press 3 px below the top edge (a partly visible line) : outer scroll 9 -> 9 (button down) -> 9 (released) ; caret 35
+  double-click on the partly visible bottom line : outer scroll 9 -> 9 ; selection [703,704]
+  triple-click on the partly visible bottom line : outer scroll 9 -> 9 ; selection [616,704]
+  Shift+ArrowDown x18 from the start (selection@outer scroll): [0,66]@0 [0,88]@0 [0,154]@0 [0,176]@0 [0,242]@0 [0,264]@0 [0,330]@0 [0,352]@0 [0,418]@0 [0,440]@0 [0,506]@0 [0,528]@0 [0,594]@0 [0,616]@6 [0,682]@24 [0,704]@42 [0,770]@60 [0,792]@78
+  wheel while the button is held (pointer inside, still): outer scroll 0 -> 120 ; selection [351,351] -> [351,351] ; after a 1 px move [615,615]
+  caret at the start, the panel scrolled to the bottom by hand, then type one letter : outer scroll 649 -> 0
+  caret at the start, the panel scrolled to the bottom by hand, then ArrowLeft : outer scroll 649 -> 4
+  caret at the start, the panel scrolled to the bottom by hand, then Shift key alone : outer scroll 649 -> 649
+  caret at the start, the panel scrolled to the bottom by hand, then Ctrl+C : outer scroll 649 -> 649
+PART-R-DONE
+
+=== S) S4: a one-line box at the top of a scrolling list ===
+  the box scrolled out of view (list at the bottom, focus kept), then type one letter : list scroll 976 -> 9 (max 976) ; value "مرحباx" caret 6
+  the box scrolled out of view (list at the bottom, focus kept), then ArrowRight : list scroll 976 -> 9 (max 976) ; value "مرحبا" caret 4
+  the box scrolled out of view (list at the bottom, focus kept), then Backspace : list scroll 976 -> 9 (max 976) ; value "مرحب" caret 4
+  the box scrolled out of view (list at the bottom, focus kept), then Home : list scroll 976 -> 9 (max 976) ; value "مرحبا" caret 0
+PART-S-DONE
+
+C403D-OK
+C403D-END

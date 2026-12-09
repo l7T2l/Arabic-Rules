@@ -1,0 +1,84 @@
+browser: Chrome/156.0.8078.48 (real Chrome on Windows, headless, driven through the DevTools protocol)
+SC397-AR dir=ltr text="السطر الأول فيه كلام عربي" | dblclick at 13 -> a=12 f=16 text="فيه " nodes=tn/tn
+SC397-AR dir=ltr | shift+click at 8 ("أ") -> a=15 f=6 text="الأول فيه" nodes=tn/tn
+SC397-AR dir=ltr | shift+click at 13 ("ي") -> a=15 f=12 text="فيه" nodes=tn/tn
+SC397-AR dir=ltr | shift+click at 23 ("ب") -> a=12 f=25 text="فيه كلام عربي" nodes=tn/tn
+SC397-AR dir=ltr | shift+click at 8 ("أ") -> a=15 f=6 text="الأول فيه" nodes=tn/tn
+SC397-AR dir=ltr | shift+click at 23 ("ب") -> a=12 f=25 text="فيه كلام عربي" nodes=tn/tn
+SC397-AR dir=ltr | shift+click at 15 (" ") -> a=12 f=16 text="فيه " nodes=tn/tn
+SC397-EN dir=ltr text="hello world again" | dblclick at 8 -> a=6 f=12 text="world " nodes=tn/tn
+SC397-EN dir=ltr | shift+click at 2 ("l") -> a=11 f=0 text="hello world" nodes=tn/tn
+SC397-EN dir=ltr | shift+click at 8 ("r") -> a=11 f=6 text="world" nodes=tn/tn
+SC397-EN dir=ltr | shift+click at 14 ("a") -> a=6 f=17 text="world again" nodes=tn/tn
+SC397-EN dir=ltr | shift+click at 2 ("l") -> a=11 f=0 text="hello world" nodes=tn/tn
+SC397-EN dir=ltr | shift+click at 14 ("a") -> a=6 f=17 text="world again" nodes=tn/tn
+SC397-EN dir=ltr | shift+click at 11 (" ") -> a=6 f=17 text="world again" nodes=tn/tn
+SC397-AR dir=rtl text="السطر الأول فيه كلام عربي" | dblclick at 13 -> a=12 f=16 text="فيه " nodes=tn/tn
+SC397-AR dir=rtl | shift+click at 8 ("أ") -> a=15 f=6 text="الأول فيه" nodes=tn/tn
+SC397-AR dir=rtl | shift+click at 13 ("ي") -> a=15 f=12 text="فيه" nodes=tn/tn
+SC397-AR dir=rtl | shift+click at 23 ("ب") -> a=12 f=25 text="فيه كلام عربي" nodes=tn/tn
+SC397-AR dir=rtl | shift+click at 8 ("أ") -> a=15 f=6 text="الأول فيه" nodes=tn/tn
+SC397-AR dir=rtl | shift+click at 23 ("ب") -> a=12 f=25 text="فيه كلام عربي" nodes=tn/tn
+SC397-AR dir=rtl | shift+click at 15 (" ") -> a=12 f=16 text="فيه " nodes=tn/tn
+SC397-EN dir=rtl text="hello world again" | dblclick at 8 -> a=6 f=12 text="world " nodes=tn/tn
+SC397-EN dir=rtl | shift+click at 2 ("l") -> a=11 f=0 text="hello world" nodes=tn/tn
+SC397-EN dir=rtl | shift+click at 8 ("r") -> a=11 f=6 text="world" nodes=tn/tn
+SC397-EN dir=rtl | shift+click at 14 ("a") -> a=6 f=17 text="world again" nodes=tn/tn
+SC397-EN dir=rtl | shift+click at 2 ("l") -> a=11 f=0 text="hello world" nodes=tn/tn
+SC397-EN dir=rtl | shift+click at 14 ("a") -> a=6 f=17 text="world again" nodes=tn/tn
+SC397-EN dir=rtl | shift+click at 11 (" ") -> a=6 f=17 text="world again" nodes=tn/tn
+PRESS397 dir=ltr rect=[20, 20, 642, 192] lines(top per char)=[65, 65, 65, 65, 65, 65, 65, 65, 65, 95, 95, 95, 95, 95, 95, 95, 95, 95, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125] len=28
+PRESS397 dir=ltr | press above-middle at (331,30) -> caret a=8 f=8 text="" nodes=tn/tn caretx=[101, 65]
+PRESS397 dir=ltr | press above-left at (35,30) -> caret a=1 f=1 text="" nodes=tn/tn caretx=[35.4, 65]
+PRESS397 dir=ltr | press above-right at (627,30) -> caret a=8 f=8 text="" nodes=tn/tn caretx=[101, 65]
+PRESS397 dir=ltr | press below-middle at (331,182) -> caret a=28 f=28 text="" nodes=tn/tn caretx=[113.3, 125]
+PRESS397 dir=ltr | press below-left at (35,182) -> caret a=19 f=19 text="" nodes=tn/tn caretx=[35.4, 125]
+PRESS397 dir=ltr | press below-right at (627,182) -> caret a=28 f=28 text="" nodes=tn/tn caretx=[113.3, 125]
+PRESS397 dir=ltr | press beside line2 far right (inside the box) at (627,106) -> caret a=17 f=17 text="" nodes=tn/tn caretx=[98.8, 95]
+PRESS397 dir=ltr | press beside line2 far left (inside the box) at (35,106) -> caret a=10 f=10 text="" nodes=tn/tn caretx=[35.4, 95]
+PRESS397 dir=ltr | press above the box (outside, 25 px over the border) at (331,-5) -> caret a=-1 f=-1 text="" nodes=other/other caretx=null
+PRESS397 dir=ltr | press below the box (outside, 25 px under) at (331,217) -> caret a=-1 f=-1 text="" nodes=other/other caretx=null
+PRESS397 dir=rtl rect=[20, 20, 642, 192] lines(top per char)=[65, 65, 65, 65, 65, 65, 65, 65, 65, 95, 95, 95, 95, 95, 95, 95, 95, 95, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125] len=28
+PRESS397 dir=rtl | press above-middle at (331,30) -> caret a=8 f=8 text="" nodes=tn/tn caretx=[631, 65]
+PRESS397 dir=rtl | press above-left at (35,30) -> caret a=8 f=8 text="" nodes=tn/tn caretx=[631, 65]
+PRESS397 dir=rtl | press above-right at (627,30) -> caret a=0 f=0 text="" nodes=tn/tn caretx=[560.9, 65]
+PRESS397 dir=rtl | press below-middle at (331,182) -> caret a=28 f=28 text="" nodes=tn/tn caretx=[631, 125]
+PRESS397 dir=rtl | press below-left at (35,182) -> caret a=28 f=28 text="" nodes=tn/tn caretx=[631, 125]
+PRESS397 dir=rtl | press below-right at (627,182) -> caret a=18 f=18 text="" nodes=tn/tn caretx=[548.7, 125]
+PRESS397 dir=rtl | press beside line2 far right (inside the box) at (627,106) -> caret a=9 f=9 text="" nodes=tn/tn caretx=[563.2, 95]
+PRESS397 dir=rtl | press beside line2 far left (inside the box) at (35,106) -> caret a=17 f=17 text="" nodes=tn/tn caretx=[631, 95]
+PRESS397 dir=rtl | press above the box (outside, 25 px over the border) at (331,-5) -> caret a=-1 f=-1 text="" nodes=other/other caretx=null
+PRESS397 dir=rtl | press below the box (outside, 25 px under) at (331,217) -> caret a=-1 f=-1 text="" nodes=other/other caretx=null
+W3 width=150 wraps after world: lines(top per char)=[221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 251, 251, 251, 251, 251, 251, 251]
+W3 char rects (i,ch,left,right,top): [[0, "م", 167, 175, 221], [1, "ر", 157, 167, 221], [2, "ح", 147, 157, 221], [3, "ب", 142, 147, 221], [4, "ا", 137, 142, 221], [5, " ", 132, 137, 221], [6, "h", 36, 47, 221], [7, "e", 47, 58, 221], [8, "l", 58, 63, 221], [9, "l", 63, 67, 221], [10, "o", 67, 78, 221], [11, " ", 78, 84, 221], [12, "w", 84, 98, 221], [13, "o", 98, 110, 221], [14, "r", 109, 116, 221], [15, "l", 116, 121, 221], [16, "d", 121, 132, 221], [17, " ", 31, 36, 221], [18, "ي", 170, 175, 251], [19, "ا", 166, 170, 251], [20, " ", 160, 166, 251], [21, "أ", 156, 160, 251], [22, "ح", 145, 156, 251], [23, "م", 137, 145, 251], [24, "د", 131, 137, 251]]
+W3 click at 2 ("ح") -> a=2 f=2 text="" nodes=tn/tn caretx=[157.3, 221]
+W3 from 2: End -> focus=18 caretx=[30.5, 221]
+W3 from 2: ArrowLeft -> focus=19 caretx=[170.1, 251]
+W3 from 2: ArrowRight -> focus=18 caretx=[30.5, 221]
+W3 from 2: ArrowRight -> focus=17 caretx=[36.1, 221]
+W3 from 2: Home -> focus=0 caretx=[175, 221]
+W3 from 2: ArrowLeft -> focus=1 caretx=[167.1, 221]
+W3 from 2: ArrowLeft -> focus=2 caretx=[157.3, 221]
+W3 click at 8 ("l") -> a=9 f=9 text="" nodes=tn/tn caretx=[62.8, 221]
+W3 from 8: End -> focus=18 caretx=[30.5, 221]
+W3 from 8: ArrowLeft -> focus=19 caretx=[170.1, 251]
+W3 from 8: ArrowRight -> focus=18 caretx=[30.5, 221]
+W3 from 8: ArrowRight -> focus=17 caretx=[36.1, 221]
+W3 from 8: Home -> focus=0 caretx=[175, 221]
+W3 from 8: ArrowLeft -> focus=1 caretx=[167.1, 221]
+W3 from 8: ArrowLeft -> focus=2 caretx=[157.3, 221]
+W3 click at 14 ("r") -> a=15 f=15 text="" nodes=tn/tn caretx=[116.1, 221]
+W3 from 14: End -> focus=18 caretx=[30.5, 221]
+W3 from 14: ArrowLeft -> focus=19 caretx=[170.1, 251]
+W3 from 14: ArrowRight -> focus=18 caretx=[30.5, 221]
+W3 from 14: ArrowRight -> focus=17 caretx=[36.1, 221]
+W3 from 14: Home -> focus=0 caretx=[175, 221]
+W3 from 14: ArrowLeft -> focus=1 caretx=[167.1, 221]
+W3 from 14: ArrowLeft -> focus=2 caretx=[157.3, 221]
+W3-LTR lines(top per char)=[221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 221, 251, 251, 251, 251, 251, 251, 251]
+W3-LTR from 2: End -> focus=18 caretx=[169.5, 221]
+W3-LTR from 2: ArrowLeft -> focus=17 caretx=[163.9, 221]
+W3-LTR from 2: ArrowRight -> focus=18 caretx=[169.5, 221]
+W3-LTR from 2: Home -> focus=18 caretx=[169.5, 221]
+REF397-OK
+REF397-END

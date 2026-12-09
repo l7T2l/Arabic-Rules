@@ -1,0 +1,113 @@
+browser: Chrome/156.0.8078.80 (real Chrome on Windows, headless, driven through the DevTools protocol)
+PARA397 dir=ltr text="first line here\nsecond line here\nthird line here" | triple click at 20 (paragraph 2) -> a=16 f=33 text="second line here\n" nodes=tn/tn
+PARA397 dir=ltr | shift+click at 24 ("i", inside paragraph 2) -> a=16 f=33 text="second line here\n" nodes=tn/tn
+PARA397 dir=ltr | shift+click at 5 (" ", paragraph 1) -> a=33 f=0 text="first line here\nsecond line here\n" nodes=tn/tn
+PARA397 dir=ltr | shift+click at 40 ("i", paragraph 3) -> a=16 f=48 text="second line here\nthird line here" nodes=tn/tn
+PARA397 dir=ltr | shift+click at 24 ("i", inside paragraph 2 again) -> a=16 f=33 text="second line here\n" nodes=tn/tn
+PARA397 dir=ltr | shift+click at 16 ("s", first char of paragraph 2) -> a=16 f=33 text="second line here\n" nodes=tn/tn
+PARA397 dir=ltr | shift+click at 31 ("e", last char of paragraph 2) -> a=16 f=33 text="second line here\n" nodes=tn/tn
+PARA397 dir=rtl text="first line here\nsecond line here\nthird line here" | triple click at 20 (paragraph 2) -> a=16 f=33 text="second line here\n" nodes=tn/tn
+PARA397 dir=rtl | shift+click at 24 ("i", inside paragraph 2) -> a=16 f=33 text="second line here\n" nodes=tn/tn
+PARA397 dir=rtl | shift+click at 5 (" ", paragraph 1) -> a=33 f=0 text="first line here\nsecond line here\n" nodes=tn/tn
+PARA397 dir=rtl | shift+click at 40 ("i", paragraph 3) -> a=16 f=48 text="second line here\nthird line here" nodes=tn/tn
+PARA397 dir=rtl | shift+click at 24 ("i", inside paragraph 2 again) -> a=16 f=33 text="second line here\n" nodes=tn/tn
+PARA397 dir=rtl | shift+click at 16 ("s", first char of paragraph 2) -> a=16 f=33 text="second line here\n" nodes=tn/tn
+PARA397 dir=rtl | shift+click at 31 ("e", last char of paragraph 2) -> a=16 f=33 text="second line here\n" nodes=tn/tn
+END397-EN dir=ltr text="hello world again" | dblclick at 14 -> a=12 f=17 text="again" nodes=tn/tn
+END397-EN dir=ltr | shift+click 3 px past the last glyph (outer side) x=184 -> a=12 f=17 text="again" nodes=tn/tn
+END397-EN dir=ltr | shift+click 12 px past the last glyph (outer side) x=193 -> a=12 f=17 text="again" nodes=tn/tn
+END397-EN dir=ltr | shift+click inner half of the last glyph x=178 -> a=12 f=17 text="again" nodes=tn/tn
+END397-AR dir=ltr text="السطر الأول فيه كلام عربي" | dblclick at 23 -> a=21 f=25 text="عربي" nodes=tn/tn
+END397-AR dir=ltr | shift+click 3 px past the last glyph (outer side) x=28 -> a=25 f=0 text="السطر الأول فيه كلام عربي" nodes=tn/tn
+END397-AR dir=ltr | shift+click 12 px past the last glyph (outer side) x=19 -> a=25 f=0 text="السطر الأول فيه كلام عربي" nodes=tn/tn
+END397-AR dir=ltr | shift+click inner half of the last glyph x=34 -> a=25 f=0 text="السطر الأول فيه كلام عربي" nodes=tn/tn
+END397-EN dir=rtl text="hello world again" | dblclick at 14 -> a=12 f=17 text="again" nodes=tn/tn
+END397-EN dir=rtl | shift+click 3 px past the last glyph (outer side) x=634 -> a=17 f=0 text="hello world again" nodes=tn/tn
+END397-EN dir=rtl | shift+click 12 px past the last glyph (outer side) x=643 -> a=17 f=0 text="hello world again" nodes=tn/tn
+END397-EN dir=rtl | shift+click inner half of the last glyph x=628 -> a=17 f=0 text="hello world again" nodes=tn/tn
+END397-AR dir=rtl text="السطر الأول فيه كلام عربي" | dblclick at 23 -> a=21 f=25 text="عربي" nodes=tn/tn
+END397-AR dir=rtl | shift+click 3 px past the last glyph (outer side) x=450 -> a=21 f=25 text="عربي" nodes=tn/tn
+END397-AR dir=rtl | shift+click 12 px past the last glyph (outer side) x=441 -> a=21 f=25 text="عربي" nodes=tn/tn
+END397-AR dir=rtl | shift+click inner half of the last glyph x=456 -> a=21 f=25 text="عربي" nodes=tn/tn
+SPACE397-EN dir=ltr text="hello world again" | dblclick at 8 -> a=6 f=12 text="world " nodes=tn/tn
+SPACE397-EN dir=ltr | the space 11 rect left=126.6 right=132.2 (width 5.6)
+SPACE397-EN dir=ltr | shift+click on the space (left third) x=127.5 -> a=6 f=12 text="world " nodes=tn/tn
+SPACE397-EN dir=ltr | shift+click on the space (centre) x=129.4 -> a=6 f=17 text="world again" nodes=tn/tn
+SPACE397-EN dir=ltr | shift+click on the space (right third) x=131.2 -> a=6 f=17 text="world again" nodes=tn/tn
+SPACE397-EN dir=ltr | shift+click on the space (left edge +0.5) x=127.1 -> a=6 f=12 text="world " nodes=tn/tn
+SPACE397-EN dir=ltr | shift+click on the space (right edge -0.5) x=131.7 -> a=6 f=17 text="world again" nodes=tn/tn
+SPACE397-EN dir=ltr | plain click on the space (left third) x=127.5 -> caret a=11 f=11 text="" nodes=tn/tn
+SPACE397-EN dir=ltr | plain click on the space (centre) x=129.4 -> caret a=12 f=12 text="" nodes=tn/tn
+SPACE397-EN dir=ltr | plain click on the space (right third) x=131.2 -> caret a=12 f=12 text="" nodes=tn/tn
+SPACE397-AR dir=ltr text="السطر الأول فيه كلام عربي" | dblclick at 13 -> a=12 f=16 text="فيه " nodes=tn/tn
+SPACE397-AR dir=ltr | the space 15 rect left=100.1 right=105.7 (width 5.6)
+SPACE397-AR dir=ltr | shift+click on the space (left third) x=101.1 -> a=12 f=20 text="فيه كلام" nodes=tn/tn
+SPACE397-AR dir=ltr | shift+click on the space (centre) x=102.9 -> a=12 f=16 text="فيه " nodes=tn/tn
+SPACE397-AR dir=ltr | shift+click on the space (right third) x=104.8 -> a=12 f=16 text="فيه " nodes=tn/tn
+SPACE397-AR dir=ltr | shift+click on the space (left edge +0.5) x=100.6 -> a=12 f=20 text="فيه كلام" nodes=tn/tn
+SPACE397-AR dir=ltr | shift+click on the space (right edge -0.5) x=105.2 -> a=12 f=16 text="فيه " nodes=tn/tn
+SPACE397-AR dir=ltr | plain click on the space (left third) x=101.1 -> caret a=16 f=16 text="" nodes=tn/tn
+SPACE397-AR dir=ltr | plain click on the space (centre) x=102.9 -> caret a=15 f=15 text="" nodes=tn/tn
+SPACE397-AR dir=ltr | plain click on the space (right third) x=104.8 -> caret a=15 f=15 text="" nodes=tn/tn
+SPACE397-EN dir=rtl text="hello world again" | dblclick at 8 -> a=6 f=12 text="world " nodes=tn/tn
+SPACE397-EN dir=rtl | the space 11 rect left=576.5 right=582.1 (width 5.6)
+SPACE397-EN dir=rtl | shift+click on the space (left third) x=577.4 -> a=6 f=12 text="world " nodes=tn/tn
+SPACE397-EN dir=rtl | shift+click on the space (centre) x=579.3 -> a=6 f=17 text="world again" nodes=tn/tn
+SPACE397-EN dir=rtl | shift+click on the space (right third) x=581.1 -> a=6 f=17 text="world again" nodes=tn/tn
+SPACE397-EN dir=rtl | shift+click on the space (left edge +0.5) x=577.0 -> a=6 f=12 text="world " nodes=tn/tn
+SPACE397-EN dir=rtl | shift+click on the space (right edge -0.5) x=581.6 -> a=6 f=17 text="world again" nodes=tn/tn
+SPACE397-EN dir=rtl | plain click on the space (left third) x=577.4 -> caret a=11 f=11 text="" nodes=tn/tn
+SPACE397-EN dir=rtl | plain click on the space (centre) x=579.3 -> caret a=12 f=12 text="" nodes=tn/tn
+SPACE397-EN dir=rtl | plain click on the space (right third) x=581.1 -> caret a=12 f=12 text="" nodes=tn/tn
+SPACE397-AR dir=rtl text="السطر الأول فيه كلام عربي" | dblclick at 13 -> a=12 f=16 text="فيه " nodes=tn/tn
+SPACE397-AR dir=rtl | the space 15 rect left=522.5 right=528.1 (width 5.6)
+SPACE397-AR dir=rtl | shift+click on the space (left third) x=523.4 -> a=12 f=20 text="فيه كلام" nodes=tn/tn
+SPACE397-AR dir=rtl | shift+click on the space (centre) x=525.3 -> a=12 f=16 text="فيه " nodes=tn/tn
+SPACE397-AR dir=rtl | shift+click on the space (right third) x=527.1 -> a=12 f=16 text="فيه " nodes=tn/tn
+SPACE397-AR dir=rtl | shift+click on the space (left edge +0.5) x=523.0 -> a=12 f=20 text="فيه كلام" nodes=tn/tn
+SPACE397-AR dir=rtl | shift+click on the space (right edge -0.5) x=527.6 -> a=12 f=16 text="فيه " nodes=tn/tn
+SPACE397-AR dir=rtl | plain click on the space (left third) x=523.4 -> caret a=16 f=16 text="" nodes=tn/tn
+SPACE397-AR dir=rtl | plain click on the space (centre) x=525.3 -> caret a=15 f=15 text="" nodes=tn/tn
+SPACE397-AR dir=rtl | plain click on the space (right third) x=527.1 -> caret a=15 f=15 text="" nodes=tn/tn
+W3C-LTR width=150 lines(top per char)=[161, 161, 161, 161, 161, 161, 161, 161, 161, 161, 161, 161, 161, 161, 161, 161, 161, 161, 191, 191, 191, 191, 191, 191, 191]
+W3C-LTR char rects (i,ch,left,right,top): [[0, "م", 55, 63, 161], [1, "ر", 45, 55, 161], [2, "ح", 34, 45, 161], [3, "ب", 30, 34, 161], [4, "ا", 25, 30, 161], [5, " ", 63, 68, 161], [6, "h", 68, 79, 161], [7, "e", 79, 91, 161], [8, "l", 91, 95, 161], [9, "l", 95, 99, 161], [10, "o", 99, 111, 161], [11, " ", 111, 116, 161], [12, "w", 116, 131, 161], [13, "o", 131, 142, 161], [14, "r", 142, 148, 161], [15, "l", 148, 153, 161], [16, "d", 153, 164, 161], [17, " ", 164, 169, 161], [18, "ي", 64, 69, 191], [19, "ا", 60, 65, 191], [20, " ", 54, 60, 191], [21, "أ", 50, 54, 191], [22, "ح", 40, 50, 191], [23, "م", 32, 40, 191], [24, "د", 25, 32, 191]]
+W3C-LTR click at 2 -> a=2 f=2 text="" nodes=tn/tn caretx=[45.1, 161]
+W3C-LTR from 2: End -> a=18 f=18 caretx=[169.5, 161]
+W3C-LTR from 2: ArrowLeft -> a=17 f=17 caretx=[163.9, 161]
+W3C-LTR from 2: ArrowRight -> a=18 f=18 caretx=[169.5, 161]
+W3C-LTR from 2: Home -> a=18 f=18 caretx=[169.5, 161]
+W3C-LTR from 2: End -> a=25 f=25 caretx=[25, 191]
+W3C-LTR from 2: Home -> a=18 f=18 caretx=[169.5, 161]
+W3C-LTR from 2: ArrowRight -> a=19 f=19 caretx=[64.5, 191]
+W3C-LTR from 2: ArrowRight -> a=20 f=20 caretx=[59.9, 191]
+W3C-RTL from 2: End -> a=18 f=18 caretx=[30.5, 161]
+W3C-RTL from 2: Home -> a=0 f=0 caretx=[175, 161]
+W3C-RTL from 2: End -> a=18 f=18 caretx=[30.5, 161]
+DRAG397 dir=rtl char rects (i,ch,left,right): [[0, "h", 481, 492], [1, "e", 492, 503], [2, "l", 503, 508], [3, "l", 508, 512], [4, "o", 512, 523], [5, " ", 523, 529], [6, "w", 529, 543], [7, "o", 543, 554], [8, "r", 554, 561], [9, "l", 561, 565], [10, "d", 565, 576], [11, " ", 576, 582], [12, "a", 582, 593], [13, "g", 593, 604], [14, "a", 604, 615], [15, "i", 615, 620], [16, "n", 620, 631]]
+DRAG397 dir=rtl | dblclick world (second press held) -> a=6 f=12 text="world " nodes=tn/tn
+DRAG397 dir=rtl | held move to inside hello (char 2) x=505 -> a=11 f=17 text=" again" nodes=tn/tn
+DRAG397 dir=rtl | held move to 5 px outside hello on its outer side x=497 -> a=11 f=17 text=" again" nodes=tn/tn
+DRAG397 dir=rtl | held move to inside world again (char 8) x=558 -> a=12 f=6 text="world " nodes=tn/tn
+DRAG397 dir=rtl | held move to inside again (char 14) x=610 -> a=11 f=0 text="hello world" nodes=tn/tn
+DRAG397 dir=rtl | held move to 5 px outside again on its outer side x=615 -> a=11 f=0 text="hello world" nodes=tn/tn
+DRAG397 dir=rtl | held move to back inside world (char 8) x=558 -> a=11 f=6 text="world" nodes=tn/tn
+DRAG397 dir=rtl | after release: shift+click hello (2) -> a=11 f=0 text="hello world" nodes=tn/tn
+DRAG397 dir=rtl | held shift-drag 3 px inward x=502 -> a=11 f=17 text=" again" nodes=tn/tn
+DRAG397 dir=rtl | held shift-drag to char 3 x=510 -> a=11 f=17 text=" again" nodes=tn/tn
+DRAG397 dir=rtl | held shift-drag into world (8) x=558 -> a=12 f=6 text="world " nodes=tn/tn
+DRAG397 dir=rtl | held shift-drag into again (14) x=610 -> a=11 f=0 text="hello world" nodes=tn/tn
+DRAG397 dir=ltr char rects (i,ch,left,right): [[0, "h", 31, 42], [1, "e", 42, 53], [2, "l", 53, 58], [3, "l", 58, 62], [4, "o", 62, 73], [5, " ", 73, 79], [6, "w", 79, 93], [7, "o", 93, 104], [8, "r", 104, 111], [9, "l", 111, 115], [10, "d", 115, 127], [11, " ", 127, 132], [12, "a", 132, 143], [13, "g", 143, 154], [14, "a", 154, 166], [15, "i", 166, 170], [16, "n", 170, 181]]
+DRAG397 dir=ltr | dblclick world (second press held) -> a=6 f=12 text="world " nodes=tn/tn
+DRAG397 dir=ltr | held move to inside hello (char 2) x=55 -> a=11 f=0 text="hello world" nodes=tn/tn
+DRAG397 dir=ltr | held move to 5 px outside hello on its outer side x=26 -> a=11 f=0 text="hello world" nodes=tn/tn
+DRAG397 dir=ltr | held move to inside world again (char 8) x=108 -> a=11 f=6 text="world" nodes=tn/tn
+DRAG397 dir=ltr | held move to inside again (char 14) x=160 -> a=6 f=17 text="world again" nodes=tn/tn
+DRAG397 dir=ltr | held move to 5 px outside again on its outer side x=186 -> a=6 f=17 text="world again" nodes=tn/tn
+DRAG397 dir=ltr | held move to back inside world (char 8) x=108 -> a=6 f=11 text="world" nodes=tn/tn
+DRAG397 dir=ltr | after release: shift+click hello (2) -> a=11 f=0 text="hello world" nodes=tn/tn
+DRAG397 dir=ltr | held shift-drag 3 px inward x=58 -> a=11 f=0 text="hello world" nodes=tn/tn
+DRAG397 dir=ltr | held shift-drag to char 3 x=60 -> a=11 f=0 text="hello world" nodes=tn/tn
+DRAG397 dir=ltr | held shift-drag into world (8) x=108 -> a=11 f=6 text="world" nodes=tn/tn
+DRAG397 dir=ltr | held shift-drag into again (14) x=160 -> a=6 f=17 text="world again" nodes=tn/tn
+REF397C-OK
+REF397C-END

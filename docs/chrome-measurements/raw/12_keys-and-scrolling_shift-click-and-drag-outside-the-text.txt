@@ -1,0 +1,108 @@
+browser: Chrome/157.0.8103.51 (real Chrome on Windows, headless, driven through the DevTools protocol)
+K dir=rtl text=AR ArrowUp from the end: start scrollTop=86 caret=164 | Up1: scrollTop=86 caret=128 | Up2: scrollTop=73 caret=90 | Up3: scrollTop=43 caret=55 | Up4: scrollTop=13 caret=23 | Up5: scrollTop=13 caret=0 | Up6: scrollTop=13 caret=0
+K dir=rtl Ctrl+Home from the end: scrollTop=13 caret=0
+K dir=rtl PageUp x3 from the end: scrollTop=73, 13, 0 caret=90, 0, 0
+K dir=ltr text=EN ArrowUp from the end: start scrollTop=146 caret=188 | Up1: scrollTop=146 caret=156 | Up2: scrollTop=133 caret=131 | Up3: scrollTop=103 caret=106 | Up4: scrollTop=73 caret=79 | Up5: scrollTop=43 caret=55 | Up6: scrollTop=13 caret=27 | Up7: scrollTop=13 caret=0 | Up8: scrollTop=13 caret=0
+K dir=ltr Ctrl+Home from the end: scrollTop=13 caret=0
+K dir=ltr PageUp x3 from the end: scrollTop=133, 73, 13 caret=131, 79, 0
+PART-K-DONE
+F AR dir=ltr len=25: caret 13 then Shift+click left of the ink -> [13,13] ; caret 13 then Shift+click right of the ink -> [13,25]
+F AR dir=rtl len=25: caret 13 then Shift+click left of the ink -> [13,25] ; caret 13 then Shift+click right of the ink -> [13,13]
+F EN dir=ltr len=17: caret 9 then Shift+click left of the ink -> [9,9] ; caret 9 then Shift+click right of the ink -> [9,17]
+F EN dir=rtl len=17: caret 9 then Shift+click left of the ink -> [9,17] ; caret 9 then Shift+click right of the ink -> [9,9]
+F MIX dir=ltr len=25: caret 13 then Shift+click left of the ink -> [13,13] ; caret 13 then Shift+click right of the ink -> [13,25]
+F MIX dir=rtl len=25: caret 13 then Shift+click left of the ink -> [13,25] ; caret 13 then Shift+click right of the ink -> [13,13]
+F ENX dir=ltr len=21: caret 10 then Shift+click left of the ink -> [10,10] ; caret 10 then Shift+click right of the ink -> [10,21]
+F ENX dir=rtl len=21: caret 10 then Shift+click left of the ink -> [10,21] ; caret 10 then Shift+click right of the ink -> [10,10]
+PART-F-DONE
+E AR2 dir=ltr len=47 newline at 25 box=[60,90,598,354] line1 ink=[69..247 y 129..151] line2 ink=[69..216 y 159..181]
+E AR2 dir=ltr single click BELOW the text: left end of line 2 -> 46 ; middle of line 2 -> 37 ; right end of line 2 -> 27 ; left of line 2 ink -> -1 ; right of line 2 ink -> 47
+E AR2 dir=ltr single click ABOVE the text: left end of line 1 -> 24 ; middle of line 1 -> 13 ; right end of line 1 -> 1
+E AR2 dir=ltr plain drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [46,46] ; middle of line 2 -> [37,37] ; right end of line 2 -> [4,27] ; left of line 2 ink -> [26,26] ; right of line 2 ink -> [47,47]
+E AR2 dir=ltr plain drag from char 29 (line 2) to ABOVE the text: left end of line 1 -> [24,24] ; middle of line 1 -> [30,13] ; right end of line 1 -> [1,1]
+E AR2 dir=ltr double-click drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [21,47] ; middle of line 2 -> [21,38] ; right end of line 2 -> [21,31] ; left of line 2 ink -> [21,31] ; right of line 2 ink -> [21,47]
+E AR2 dir=ltr caret at char 3 then Shift+click BELOW the text: left end of line 2 -> [3,46] ; middle of line 2 -> [3,37] ; right end of line 2 -> [3,27] ; left of line 2 ink -> [3,3] ; right of line 2 ink -> [3,47]
+E AR2 dir=ltr caret at char 29 then Shift+click ABOVE the text: left end of line 1 -> [29,24] ; middle of line 1 -> [29,13] ; right end of line 1 -> [29,1]
+E AR2 dir=rtl len=47 newline at 25 box=[60,90,598,354] line1 ink=[411..589 y 129..151] line2 ink=[442..589 y 159..181]
+E AR2 dir=rtl single click BELOW the text: left end of line 2 -> 46 ; middle of line 2 -> 37 ; right end of line 2 -> 27 ; left of line 2 ink -> 47 ; right of line 2 ink -> -1
+E AR2 dir=rtl single click ABOVE the text: left end of line 1 -> 24 ; middle of line 1 -> 13 ; right end of line 1 -> 1
+E AR2 dir=rtl plain drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [46,46] ; middle of line 2 -> [4,37] ; right end of line 2 -> [27,27] ; left of line 2 ink -> [47,47] ; right of line 2 ink -> [26,26]
+E AR2 dir=rtl plain drag from char 29 (line 2) to ABOVE the text: left end of line 1 -> [24,24] ; middle of line 1 -> [30,13] ; right end of line 1 -> [1,1]
+E AR2 dir=rtl double-click drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [0,47] ; middle of line 2 -> [0,38] ; right end of line 2 -> [0,31] ; left of line 2 ink -> [0,47] ; right of line 2 ink -> [0,31]
+E AR2 dir=rtl caret at char 3 then Shift+click BELOW the text: left end of line 2 -> [3,46] ; middle of line 2 -> [3,37] ; right end of line 2 -> [3,27] ; left of line 2 ink -> [3,47] ; right of line 2 ink -> [3,3]
+E AR2 dir=rtl caret at char 29 then Shift+click ABOVE the text: left end of line 1 -> [29,24] ; middle of line 1 -> [29,13] ; right end of line 1 -> [29,1]
+E EN2 dir=ltr len=47 newline at 26 box=[60,90,598,354] line1 ink=[69..284 y 129..151] line2 ink=[69..240 y 159..181]
+E EN2 dir=ltr single click BELOW the text: left end of line 2 -> 28 ; middle of line 2 -> 37 ; right end of line 2 -> 46 ; left of line 2 ink -> -1 ; right of line 2 ink -> 47
+E EN2 dir=ltr single click ABOVE the text: left end of line 1 -> 1 ; middle of line 1 -> 14 ; right end of line 1 -> 25
+E EN2 dir=ltr plain drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [3,28] ; middle of line 2 -> [37,37] ; right end of line 2 -> [46,46] ; left of line 2 ink -> [3,27] ; right of line 2 ink -> [47,47]
+E EN2 dir=ltr plain drag from char 30 (line 2) to ABOVE the text: left end of line 1 -> [30,1] ; middle of line 1 -> [14,14] ; right end of line 1 -> [25,25]
+E EN2 dir=ltr double-click drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [0,33] ; middle of line 2 -> [0,38] ; right end of line 2 -> [0,47] ; left of line 2 ink -> [0,33] ; right of line 2 ink -> [0,47]
+E EN2 dir=ltr caret at char 3 then Shift+click BELOW the text: left end of line 2 -> [4,28] ; middle of line 2 -> [4,37] ; right end of line 2 -> [4,46] ; left of line 2 ink -> [4,4] ; right of line 2 ink -> [4,47]
+E EN2 dir=ltr caret at char 30 then Shift+click ABOVE the text: left end of line 1 -> [31,1] ; middle of line 1 -> [31,14] ; right end of line 1 -> [31,25]
+E EN2 dir=rtl len=47 newline at 26 box=[60,90,598,354] line1 ink=[374..589 y 129..151] line2 ink=[418..589 y 159..181]
+E EN2 dir=rtl single click BELOW the text: left end of line 2 -> 28 ; middle of line 2 -> 37 ; right end of line 2 -> 46 ; left of line 2 ink -> 47 ; right of line 2 ink -> -1
+E EN2 dir=rtl single click ABOVE the text: left end of line 1 -> 1 ; middle of line 1 -> 14 ; right end of line 1 -> 25
+E EN2 dir=rtl plain drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [28,28] ; middle of line 2 -> [37,37] ; right end of line 2 -> [46,46] ; left of line 2 ink -> [3,47] ; right of line 2 ink -> [27,27]
+E EN2 dir=rtl plain drag from char 30 (line 2) to ABOVE the text: left end of line 1 -> [1,1] ; middle of line 1 -> [14,14] ; right end of line 1 -> [25,25]
+E EN2 dir=rtl double-click drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [21,33] ; middle of line 2 -> [21,38] ; right end of line 2 -> [21,47] ; left of line 2 ink -> [21,47] ; right of line 2 ink -> [21,33]
+E EN2 dir=rtl caret at char 3 then Shift+click BELOW the text: left end of line 2 -> [4,28] ; middle of line 2 -> [4,37] ; right end of line 2 -> [4,46] ; left of line 2 ink -> [4,47] ; right of line 2 ink -> [4,4]
+E EN2 dir=rtl caret at char 30 then Shift+click ABOVE the text: left end of line 1 -> [31,1] ; middle of line 1 -> [31,14] ; right end of line 1 -> [31,25]
+E MIX2 dir=ltr len=43 newline at 25 box=[60,90,598,354] line1 ink=[69..258 y 129..151] line2 ink=[69..214 y 159..181]
+E MIX2 dir=ltr single click BELOW the text: left end of line 2 -> 27 ; middle of line 2 -> 33 ; right end of line 2 -> 42 ; left of line 2 ink -> -1 ; right of line 2 ink -> 43
+E MIX2 dir=ltr single click ABOVE the text: left end of line 1 -> 4 ; middle of line 1 -> 12 ; right end of line 1 -> 19
+E MIX2 dir=ltr plain drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [4,27] ; middle of line 2 -> [4,33] ; right end of line 2 -> [4,42] ; left of line 2 ink -> [4,26] ; right of line 2 ink -> [4,43]
+E MIX2 dir=ltr plain drag from char 29 (line 2) to ABOVE the text: left end of line 1 -> [29,4] ; middle of line 1 -> [12,12] ; right end of line 1 -> [19,19]
+E MIX2 dir=ltr double-click drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [0,32] ; middle of line 2 -> [0,38] ; right end of line 2 -> [0,43] ; left of line 2 ink -> [0,32] ; right of line 2 ink -> [0,43]
+E MIX2 dir=ltr caret at char 3 then Shift+click BELOW the text: left end of line 2 -> [4,27] ; middle of line 2 -> [4,33] ; right end of line 2 -> [4,42] ; left of line 2 ink -> [4,4] ; right of line 2 ink -> [4,43]
+E MIX2 dir=ltr caret at char 29 then Shift+click ABOVE the text: left end of line 1 -> [30,4] ; middle of line 1 -> [30,12] ; right end of line 1 -> [30,19]
+E MIX2 dir=rtl len=43 newline at 25 box=[60,90,598,354] line1 ink=[400..589 y 129..151] line2 ink=[445..589 y 159..181]
+E MIX2 dir=rtl single click BELOW the text: left end of line 2 -> 40 ; middle of line 2 -> 33 ; right end of line 2 -> 31 ; left of line 2 ink -> 43 ; right of line 2 ink -> -1
+E MIX2 dir=rtl single click ABOVE the text: left end of line 1 -> 24 ; middle of line 1 -> 11 ; right end of line 1 -> 1
+E MIX2 dir=rtl plain drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [40,40] ; middle of line 2 -> [33,33] ; right end of line 2 -> [31,31] ; left of line 2 ink -> [43,43] ; right of line 2 ink -> [26,26]
+E MIX2 dir=rtl plain drag from char 29 (line 2) to ABOVE the text: left end of line 1 -> [24,24] ; middle of line 1 -> [11,11] ; right end of line 1 -> [1,1]
+E MIX2 dir=rtl double-click drag from char 3 (line 1) to BELOW the text: left end of line 2 -> [0,43] ; middle of line 2 -> [0,38] ; right end of line 2 -> [0,32] ; left of line 2 ink -> [0,43] ; right of line 2 ink -> [0,32]
+E MIX2 dir=rtl caret at char 3 then Shift+click BELOW the text: left end of line 2 -> [3,40] ; middle of line 2 -> [3,33] ; right end of line 2 -> [3,31] ; left of line 2 ink -> [3,43] ; right of line 2 ink -> [3,3]
+E MIX2 dir=rtl caret at char 29 then Shift+click ABOVE the text: left end of line 1 -> [30,24] ; middle of line 1 -> [30,11] ; right end of line 1 -> [30,1]
+PART-E-DONE
+D dir=rtl text=AR plain drag rep=0: start scrollTop=86 ; series 0.00s:0 ; held: scrollTop=0 sel=[17,160] ; released: scrollTop=0 sel=[17,160]
+D dir=rtl text=AR plain drag rep=1: start scrollTop=86 ; series 0.00s:86 ; held: scrollTop=86 sel=[17,160] ; released: scrollTop=86 sel=[17,160]
+D dir=rtl text=AR plain drag rep=2: start scrollTop=86 ; series 0.00s:86 ; held: scrollTop=86 sel=[17,160] ; released: scrollTop=86 sel=[17,160]
+D dir=rtl text=AR plain drag rep=3: start scrollTop=86 ; series 0.00s:86 ; held: scrollTop=86 sel=[17,160] ; released: scrollTop=86 sel=[17,160]
+D-SUMMARY dir=rtl text=AR plain drag: final scrollTop of the 4 runs = 0, 86, 86, 86
+D dir=rtl text=AR double-click drag rep=0: start scrollTop=86 ; series 0.00s:0 ; held: scrollTop=0 sel=[13,164] ; released: scrollTop=0 sel=[13,164]
+D dir=rtl text=AR double-click drag rep=1: start scrollTop=86 ; series 0.00s:0 ; held: scrollTop=0 sel=[13,164] ; released: scrollTop=0 sel=[13,164]
+D dir=rtl text=AR double-click drag rep=2: start scrollTop=86 ; series 0.00s:0 ; held: scrollTop=0 sel=[13,158] ; released: scrollTop=0 sel=[13,158]
+D dir=rtl text=AR double-click drag rep=3: start scrollTop=86 ; series 0.00s:0 ; held: scrollTop=0 sel=[13,157] ; released: scrollTop=0 sel=[13,157]
+D-SUMMARY dir=rtl text=AR double-click drag: final scrollTop of the 4 runs = 0, 0, 0, 0
+D dir=ltr text=AR plain drag rep=0: start scrollTop=86 ; series 0.00s:86 ; held: scrollTop=86 sel=[13,157] ; released: scrollTop=86 sel=[13,157]
+D dir=ltr text=AR plain drag rep=1: start scrollTop=86 ; series 0.00s:86 ; held: scrollTop=86 sel=[13,157] ; released: scrollTop=86 sel=[13,157]
+D dir=ltr text=AR plain drag rep=2: start scrollTop=86 ; series 0.00s:86 ; held: scrollTop=86 sel=[13,157] ; released: scrollTop=86 sel=[13,157]
+D dir=ltr text=AR plain drag rep=3: start scrollTop=86 ; series 0.00s:86 ; held: scrollTop=86 sel=[13,157] ; released: scrollTop=86 sel=[13,157]
+D-SUMMARY dir=ltr text=AR plain drag: final scrollTop of the 4 runs = 86, 86, 86, 86
+D dir=ltr text=AR double-click drag rep=0: start scrollTop=86 ; series 0.00s:0 ; held: scrollTop=0 sel=[13,147] ; released: scrollTop=0 sel=[13,147]
+D dir=ltr text=AR double-click drag rep=1: start scrollTop=86 ; series 0.00s:0 ; held: scrollTop=0 sel=[12,146] ; released: scrollTop=0 sel=[12,146]
+D dir=ltr text=AR double-click drag rep=2: start scrollTop=86 ; series 0.00s:0 ; held: scrollTop=0 sel=[8,146] ; released: scrollTop=0 sel=[8,146]
+D dir=ltr text=AR double-click drag rep=3: start scrollTop=86 ; series 0.00s:0 ; held: scrollTop=0 sel=[8,140] ; released: scrollTop=0 sel=[8,140]
+D-SUMMARY dir=ltr text=AR double-click drag: final scrollTop of the 4 runs = 0, 0, 0, 0
+D dir=ltr text=EN plain drag rep=0: start scrollTop=146 ; series 0.00s:0 ; held: scrollTop=0 sel=[17,177] ; released: scrollTop=0 sel=[17,177]
+D dir=ltr text=EN plain drag rep=1: start scrollTop=146 ; series 0.00s:0 ; held: scrollTop=0 sel=[18,178] ; released: scrollTop=0 sel=[18,178]
+D dir=ltr text=EN plain drag rep=2: start scrollTop=146 ; series 0.01s:0 ; held: scrollTop=0 sel=[19,179] ; released: scrollTop=0 sel=[19,179]
+D dir=ltr text=EN plain drag rep=3: start scrollTop=146 ; series 0.00s:146 ; held: scrollTop=146 sel=[19,179] ; released: scrollTop=146 sel=[19,179]
+D-SUMMARY dir=ltr text=EN plain drag: final scrollTop of the 4 runs = 0, 0, 0, 146
+D dir=ltr text=EN double-click drag rep=0: start scrollTop=146 ; series 0.01s:0 ; held: scrollTop=0 sel=[15,178] ; released: scrollTop=0 sel=[15,178]
+D dir=ltr text=EN double-click drag rep=1: start scrollTop=146 ; series 0.00s:0 ; held: scrollTop=0 sel=[15,181] ; released: scrollTop=0 sel=[15,181]
+D dir=ltr text=EN double-click drag rep=2: start scrollTop=146 ; series 0.00s:0 ; held: scrollTop=0 sel=[19,181] ; released: scrollTop=0 sel=[19,181]
+D dir=ltr text=EN double-click drag rep=3: start scrollTop=146 ; series 0.00s:0 ; held: scrollTop=0 sel=[20,181] ; released: scrollTop=0 sel=[20,181]
+D-SUMMARY dir=ltr text=EN double-click drag: final scrollTop of the 4 runs = 0, 0, 0, 0
+D dir=rtl text=EN plain drag rep=0: start scrollTop=146 ; series 0.00s:146 ; held: scrollTop=146 sel=[20,181] ; released: scrollTop=146 sel=[20,181]
+D dir=rtl text=EN plain drag rep=1: start scrollTop=146 ; series 0.00s:146 ; held: scrollTop=146 sel=[20,181] ; released: scrollTop=146 sel=[20,181]
+D dir=rtl text=EN plain drag rep=2: start scrollTop=146 ; series 0.00s:146 ; held: scrollTop=146 sel=[20,181] ; released: scrollTop=146 sel=[20,181]
+D dir=rtl text=EN plain drag rep=3: start scrollTop=146 ; series 0.00s:146 ; held: scrollTop=146 sel=[20,181] ; released: scrollTop=146 sel=[20,181]
+D-SUMMARY dir=rtl text=EN plain drag: final scrollTop of the 4 runs = 146, 146, 146, 146
+D dir=rtl text=EN double-click drag rep=0: start scrollTop=146 ; series 0.00s:0 ; held: scrollTop=0 sel=[10,172] ; released: scrollTop=0 sel=[10,172]
+D dir=rtl text=EN double-click drag rep=1: start scrollTop=146 ; series 0.02s:0 ; held: scrollTop=0 sel=[14,177] ; released: scrollTop=0 sel=[14,177]
+D dir=rtl text=EN double-click drag rep=2: start scrollTop=146 ; series 0.02s:0 ; held: scrollTop=0 sel=[15,177] ; released: scrollTop=0 sel=[15,177]
+D dir=rtl text=EN double-click drag rep=3: start scrollTop=146 ; series 0.02s:0 ; held: scrollTop=0 sel=[15,177] ; released: scrollTop=0 sel=[15,177]
+D-SUMMARY dir=rtl text=EN double-click drag: final scrollTop of the 4 runs = 0, 0, 0, 0
+REF399B-OK
+REF399B-END

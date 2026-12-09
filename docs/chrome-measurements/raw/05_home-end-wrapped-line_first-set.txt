@@ -1,0 +1,128 @@
+browser: Chrome/156.0.8078.80 (real Chrome on Windows, headless, driven through the DevTools protocol)
+W3B PURE-EN dir=ltr width=197 text="hello world hello world again more" len=34 wrap: space 23 hangs on line 1, line 2 starts at 24; line tops=[29, 59]
+W3B PURE-EN dir=ltr End from line 1 (click at 2) -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3B PURE-EN dir=ltr ArrowLeft from 23 -> a=22 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3B PURE-EN dir=ltr ArrowRight from 23 -> a=24 ; then Home -> 24 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-EN dir=ltr ArrowLeft from 25 -> a=24 ; then Home -> 24 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-EN dir=ltr ArrowRight from 25 -> a=26 ; then Home -> 24 ; (fresh) then End -> 34  => -
+W3B PURE-EN dir=ltr Home from line 2 (caret at 26) -> a=24 ; then Home -> 24 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-EN dir=ltr End from line 2 (caret at 26) -> a=34 (text end = 34)
+W3B PURE-EN dir=ltr mouse click on the leading edge of the first letter of line 2 -> a=24 ; then Home -> 24 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-EN dir=ltr mouse click past the visual end of line 1 (inside the box) -> a=23 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3B PURE-EN dir=rtl width=197 text="hello world hello world again more" len=34 wrap: space 23 hangs on line 1, line 2 starts at 24; line tops=[29, 59]
+W3B PURE-EN dir=rtl End from line 1 (click at 2) -> a=23 ; then Home -> 23 ; (fresh) then End -> 23  => -
+W3B PURE-EN dir=rtl ArrowLeft from 23 -> a=24 ; then Home -> 24 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-EN dir=rtl ArrowRight from 23 -> a=22 ; then Home -> 23 ; (fresh) then End -> 23  => -
+W3B PURE-EN dir=rtl ArrowLeft from 25 -> a=26 ; then Home -> 24 ; (fresh) then End -> 34  => -
+W3B PURE-EN dir=rtl ArrowRight from 25 -> a=24 ; then Home -> 24 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-EN dir=rtl Home from line 2 (caret at 26) -> a=24 ; then Home -> 24 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-EN dir=rtl End from line 2 (caret at 26) -> a=34 (text end = 34)
+W3B PURE-EN dir=rtl mouse click on the leading edge of the first letter of line 2 -> a=34 ; then Home -> 24 ; (fresh) then End -> 34  => -
+W3B PURE-EN dir=rtl mouse click past the visual end of line 1 (inside the box) -> a=0 ; then Home -> 23 ; (fresh) then End -> 23  => -
+W3B PURE-AR dir=rtl width=167 text="مرحبا بالعالم مرحبا بالعالم اليوم جميل" len=38 wrap: space 27 hangs on line 1, line 2 starts at 28; line tops=[29, 59]
+W3B PURE-AR dir=rtl End from line 1 (click at 2) -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3B PURE-AR dir=rtl ArrowLeft from 27 -> a=28 ; then Home -> 28 ; (fresh) then End -> 38  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-AR dir=rtl ArrowRight from 27 -> a=26 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3B PURE-AR dir=rtl ArrowLeft from 29 -> a=30 ; then Home -> 28 ; (fresh) then End -> 38  => -
+W3B PURE-AR dir=rtl ArrowRight from 29 -> a=28 ; then Home -> 28 ; (fresh) then End -> 38  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-AR dir=rtl Home from line 2 (caret at 30) -> a=28 ; then Home -> 28 ; (fresh) then End -> 38  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-AR dir=rtl End from line 2 (caret at 30) -> a=38 (text end = 38)
+W3B PURE-AR dir=rtl mouse click on the leading edge of the first letter of line 2 -> a=28 ; then Home -> 28 ; (fresh) then End -> 38  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-AR dir=rtl mouse click past the visual end of line 1 (inside the box) -> a=27 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3B PURE-AR dir=ltr width=167 text="مرحبا بالعالم مرحبا بالعالم اليوم جميل" len=38 wrap: space 27 hangs on line 1, line 2 starts at 28; line tops=[29, 59]
+W3B PURE-AR dir=ltr End from line 1 (click at 2) -> a=27 ; then Home -> 27 ; (fresh) then End -> 27  => -
+W3B PURE-AR dir=ltr ArrowLeft from 27 -> a=26 ; then Home -> 27 ; (fresh) then End -> 27  => -
+W3B PURE-AR dir=ltr ArrowRight from 27 -> a=28 ; then Home -> 28 ; (fresh) then End -> 38  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-AR dir=ltr ArrowLeft from 29 -> a=28 ; then Home -> 28 ; (fresh) then End -> 38  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-AR dir=ltr ArrowRight from 29 -> a=30 ; then Home -> 28 ; (fresh) then End -> 38  => -
+W3B PURE-AR dir=ltr Home from line 2 (caret at 30) -> a=28 ; then Home -> 28 ; (fresh) then End -> 38  => line 2 (downstream: drawn at the start of line 2)
+W3B PURE-AR dir=ltr End from line 2 (caret at 30) -> a=38 (text end = 38)
+W3B PURE-AR dir=ltr mouse click on the leading edge of the first letter of line 2 -> a=38 ; then Home -> 28 ; (fresh) then End -> 38  => -
+W3B PURE-AR dir=ltr mouse click past the visual end of line 1 (inside the box) -> a=0 ; then Home -> 27 ; (fresh) then End -> 27  => -
+W3B S1 all-Latin line then Arabic dir=rtl End from line 1 (click at 2) -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3B S1 all-Latin line then Arabic dir=rtl ArrowLeft from 23 -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S1 all-Latin line then Arabic dir=rtl ArrowRight from 23 -> a=22 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3B S1 all-Latin line then Arabic dir=rtl ArrowLeft from 25 -> a=26 ; then Home -> 24 ; (fresh) then End -> 31  => -
+W3B S1 all-Latin line then Arabic dir=rtl ArrowRight from 25 -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S1 all-Latin line then Arabic dir=rtl Home from line 2 (caret at 26) -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S1 all-Latin line then Arabic dir=rtl End from line 2 (caret at 26) -> a=31 (text end = 31)
+W3B S1 all-Latin line then Arabic dir=rtl mouse click on the leading edge of the first letter of line 2 -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S1 all-Latin line then Arabic dir=rtl mouse click past the visual end of line 1 (inside the box) -> a=23 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3B S1 all-Latin line then Arabic dir=ltr End from line 1 (click at 2) -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3B S1 all-Latin line then Arabic dir=ltr ArrowLeft from 23 -> a=22 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3B S1 all-Latin line then Arabic dir=ltr ArrowRight from 23 -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S1 all-Latin line then Arabic dir=ltr ArrowLeft from 25 -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S1 all-Latin line then Arabic dir=ltr ArrowRight from 25 -> a=26 ; then Home -> 24 ; (fresh) then End -> 31  => -
+W3B S1 all-Latin line then Arabic dir=ltr Home from line 2 (caret at 26) -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S1 all-Latin line then Arabic dir=ltr End from line 2 (caret at 26) -> a=31 (text end = 31)
+W3B S1 all-Latin line then Arabic dir=ltr mouse click on the leading edge of the first letter of line 2 -> a=31 ; then Home -> 24 ; (fresh) then End -> 31  => -
+W3B S1 all-Latin line then Arabic dir=ltr mouse click past the visual end of line 1 (inside the box) -> a=23 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3B S2 Latin-Arabic-Latin line then Arabic dir=rtl End from line 1 (click at 2) -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3B S2 Latin-Arabic-Latin line then Arabic dir=rtl ArrowLeft from 23 -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S2 Latin-Arabic-Latin line then Arabic dir=rtl ArrowRight from 23 -> a=22 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3B S2 Latin-Arabic-Latin line then Arabic dir=rtl ArrowLeft from 25 -> a=26 ; then Home -> 24 ; (fresh) then End -> 31  => -
+W3B S2 Latin-Arabic-Latin line then Arabic dir=rtl ArrowRight from 25 -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S2 Latin-Arabic-Latin line then Arabic dir=rtl Home from line 2 (caret at 26) -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S2 Latin-Arabic-Latin line then Arabic dir=rtl End from line 2 (caret at 26) -> a=31 (text end = 31)
+W3B S2 Latin-Arabic-Latin line then Arabic dir=rtl mouse click on the leading edge of the first letter of line 2 -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S2 Latin-Arabic-Latin line then Arabic dir=rtl mouse click past the visual end of line 1 (inside the box) -> a=23 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3B S2 Latin-Arabic-Latin line then Arabic dir=ltr End from line 1 (click at 2) -> a=24 ; then Home -> 0 ; (fresh) then End -> 24  => line 1 (upstream: drawn at the end of line 1)
+W3B S2 Latin-Arabic-Latin line then Arabic dir=ltr ArrowLeft from 23 -> a=22 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3B S2 Latin-Arabic-Latin line then Arabic dir=ltr ArrowRight from 23 -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S2 Latin-Arabic-Latin line then Arabic dir=ltr ArrowLeft from 25 -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S2 Latin-Arabic-Latin line then Arabic dir=ltr ArrowRight from 25 -> a=26 ; then Home -> 24 ; (fresh) then End -> 31  => -
+W3B S2 Latin-Arabic-Latin line then Arabic dir=ltr Home from line 2 (caret at 26) -> a=24 ; then Home -> 24 ; (fresh) then End -> 31  => line 2 (downstream: drawn at the start of line 2)
+W3B S2 Latin-Arabic-Latin line then Arabic dir=ltr End from line 2 (caret at 26) -> a=31 (text end = 31)
+W3B S2 Latin-Arabic-Latin line then Arabic dir=ltr mouse click on the leading edge of the first letter of line 2 -> a=31 ; then Home -> 24 ; (fresh) then End -> 31  => -
+W3B S2 Latin-Arabic-Latin line then Arabic dir=ltr mouse click past the visual end of line 1 (inside the box) -> a=23 ; then Home -> 0 ; (fresh) then End -> 24  => -
+W3B S1m all-Arabic line then Latin dir=ltr width=167 text="مرحبا بالعالم مرحبا بالعالم hi there" len=36 wrap: space 27 hangs on line 1, line 2 starts at 28; line tops=[29, 59]
+W3B S1m all-Arabic line then Latin dir=ltr End from line 1 (click at 2) -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3B S1m all-Arabic line then Latin dir=ltr ArrowLeft from 27 -> a=26 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3B S1m all-Arabic line then Latin dir=ltr ArrowRight from 27 -> a=28 ; then Home -> 28 ; (fresh) then End -> 36  => line 2 (downstream: drawn at the start of line 2)
+W3B S1m all-Arabic line then Latin dir=ltr ArrowLeft from 29 -> a=28 ; then Home -> 28 ; (fresh) then End -> 36  => line 2 (downstream: drawn at the start of line 2)
+W3B S1m all-Arabic line then Latin dir=ltr ArrowRight from 29 -> a=30 ; then Home -> 28 ; (fresh) then End -> 36  => -
+W3B S1m all-Arabic line then Latin dir=ltr Home from line 2 (caret at 30) -> a=28 ; then Home -> 28 ; (fresh) then End -> 36  => line 2 (downstream: drawn at the start of line 2)
+W3B S1m all-Arabic line then Latin dir=ltr End from line 2 (caret at 30) -> a=36 (text end = 36)
+W3B S1m all-Arabic line then Latin dir=ltr mouse click on the leading edge of the first letter of line 2 -> a=28 ; then Home -> 28 ; (fresh) then End -> 36  => line 2 (downstream: drawn at the start of line 2)
+W3B S1m all-Arabic line then Latin dir=ltr mouse click past the visual end of line 1 (inside the box) -> a=27 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3B S1m all-Arabic line then Latin dir=rtl width=167 text="مرحبا بالعالم مرحبا بالعالم hi there" len=36 wrap: space 27 hangs on line 1, line 2 starts at 28; line tops=[29, 59]
+W3B S1m all-Arabic line then Latin dir=rtl End from line 1 (click at 2) -> a=28 ; then Home -> 0 ; (fresh) then End -> 28  => line 1 (upstream: drawn at the end of line 1)
+W3B S1m all-Arabic line then Latin dir=rtl ArrowLeft from 27 -> a=28 ; then Home -> 28 ; (fresh) then End -> 36  => line 2 (downstream: drawn at the start of line 2)
+W3B S1m all-Arabic line then Latin dir=rtl ArrowRight from 27 -> a=26 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3B S1m all-Arabic line then Latin dir=rtl ArrowLeft from 29 -> a=30 ; then Home -> 28 ; (fresh) then End -> 36  => -
+W3B S1m all-Arabic line then Latin dir=rtl ArrowRight from 29 -> a=28 ; then Home -> 28 ; (fresh) then End -> 36  => line 2 (downstream: drawn at the start of line 2)
+W3B S1m all-Arabic line then Latin dir=rtl Home from line 2 (caret at 30) -> a=28 ; then Home -> 28 ; (fresh) then End -> 36  => line 2 (downstream: drawn at the start of line 2)
+W3B S1m all-Arabic line then Latin dir=rtl End from line 2 (caret at 30) -> a=36 (text end = 36)
+W3B S1m all-Arabic line then Latin dir=rtl mouse click on the leading edge of the first letter of line 2 -> a=36 ; then Home -> 28 ; (fresh) then End -> 36  => -
+W3B S1m all-Arabic line then Latin dir=rtl mouse click past the visual end of line 1 (inside the box) -> a=27 ; then Home -> 0 ; (fresh) then End -> 28  => -
+W3B S2m Arabic-Latin-Arabic line then Latin dir=ltr width=173 text="مرحبا hello بالعالم مرحبا hi there" len=34 wrap: space 25 hangs on line 1, line 2 starts at 26; line tops=[29, 59]
+W3B S2m Arabic-Latin-Arabic line then Latin dir=ltr End from line 1 (click at 2) -> a=26 ; then Home -> 0 ; (fresh) then End -> 26  => line 1 (upstream: drawn at the end of line 1)
+W3B S2m Arabic-Latin-Arabic line then Latin dir=ltr ArrowLeft from 25 -> a=24 ; then Home -> 0 ; (fresh) then End -> 26  => -
+W3B S2m Arabic-Latin-Arabic line then Latin dir=ltr ArrowRight from 25 -> a=26 ; then Home -> 26 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B S2m Arabic-Latin-Arabic line then Latin dir=ltr ArrowLeft from 27 -> a=26 ; then Home -> 26 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B S2m Arabic-Latin-Arabic line then Latin dir=ltr ArrowRight from 27 -> a=28 ; then Home -> 26 ; (fresh) then End -> 34  => -
+W3B S2m Arabic-Latin-Arabic line then Latin dir=ltr Home from line 2 (caret at 28) -> a=26 ; then Home -> 26 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B S2m Arabic-Latin-Arabic line then Latin dir=ltr End from line 2 (caret at 28) -> a=34 (text end = 34)
+W3B S2m Arabic-Latin-Arabic line then Latin dir=ltr mouse click on the leading edge of the first letter of line 2 -> a=26 ; then Home -> 26 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B S2m Arabic-Latin-Arabic line then Latin dir=ltr mouse click past the visual end of line 1 (inside the box) -> a=25 ; then Home -> 0 ; (fresh) then End -> 26  => -
+W3B S2m Arabic-Latin-Arabic line then Latin dir=rtl width=173 text="مرحبا hello بالعالم مرحبا hi there" len=34 wrap: space 25 hangs on line 1, line 2 starts at 26; line tops=[29, 59]
+W3B S2m Arabic-Latin-Arabic line then Latin dir=rtl End from line 1 (click at 2) -> a=26 ; then Home -> 0 ; (fresh) then End -> 26  => line 1 (upstream: drawn at the end of line 1)
+W3B S2m Arabic-Latin-Arabic line then Latin dir=rtl ArrowLeft from 25 -> a=26 ; then Home -> 26 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B S2m Arabic-Latin-Arabic line then Latin dir=rtl ArrowRight from 25 -> a=24 ; then Home -> 0 ; (fresh) then End -> 26  => -
+W3B S2m Arabic-Latin-Arabic line then Latin dir=rtl ArrowLeft from 27 -> a=28 ; then Home -> 26 ; (fresh) then End -> 34  => -
+W3B S2m Arabic-Latin-Arabic line then Latin dir=rtl ArrowRight from 27 -> a=26 ; then Home -> 26 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B S2m Arabic-Latin-Arabic line then Latin dir=rtl Home from line 2 (caret at 28) -> a=26 ; then Home -> 26 ; (fresh) then End -> 34  => line 2 (downstream: drawn at the start of line 2)
+W3B S2m Arabic-Latin-Arabic line then Latin dir=rtl End from line 2 (caret at 28) -> a=34 (text end = 34)
+W3B S2m Arabic-Latin-Arabic line then Latin dir=rtl mouse click on the leading edge of the first letter of line 2 -> a=34 ; then Home -> 26 ; (fresh) then End -> 34  => -
+W3B S2m Arabic-Latin-Arabic line then Latin dir=rtl mouse click past the visual end of line 1 (inside the box) -> a=25 ; then Home -> 0 ; (fresh) then End -> 26  => -
+KB2 script-filled textarea before any focus: {"s": 32, "e": 32, "d": "forward", "focused": false} (active=btn0)
+KB2 Tab from the button before it into the script-filled textarea: active=ta textarea={"s": 32, "e": 32, "d": "forward", "focused": true}
+KB2 Tab into the never-focused HTML-content textarea: active=tb textarea={"s": 0, "e": 0, "d": "forward", "focused": true}
+KB2 textarea range set -> {"s": 3, "e": 9, "d": "forward", "focused": true}
+KB2 Shift+Tab #1 from the last button: active=in input={"s": 0, "e": 15, "d": "forward", "focused": true}
+KB2 Shift+Tab #2 back into the textarea that held [3,9]: active=tb textarea={"s": 3, "e": 9, "d": "forward", "focused": true}
+KB2 Shift+Tab again into the script-filled textarea (second visit): active=ta textarea={"s": 32, "e": 32, "d": "forward", "focused": true}
+KB2 script focus() of the textarea that held [3,9]: active=tb textarea={"s": 3, "e": 9, "d": "forward", "focused": true}
+KB2 script focus() of the single-line input: active=in input={"s": 0, "e": 15, "d": "forward", "focused": true}
+REF398B-OK
+REF398B-END

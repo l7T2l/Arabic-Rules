@@ -1,0 +1,77 @@
+browser: Chrome/156.0.8078.48 (real Chrome on Windows, headless, driven through the DevTools protocol)
+ta dir=ltr rect=[20, 20, 642, 212] text="line one\nline two\nline three"
+ta dir=ltr | press above-middle (top padding) at (331,35) -> {"a": 8, "f": 8, "d": "forward", "focused": true}
+ta dir=ltr | press above-far-left (top padding) at (24,35) -> {"a": 0, "f": 0, "d": "forward", "focused": true}
+ta dir=ltr | press above-far-right (top padding) at (638,35) -> {"a": 8, "f": 8, "d": "forward", "focused": true}
+ta dir=ltr | press below-middle (bottom padding) at (331,197) -> {"a": 28, "f": 28, "d": "forward", "focused": true}
+ta dir=ltr | press below-far-left (bottom padding) at (24,197) -> {"a": 18, "f": 18, "d": "forward", "focused": true}
+ta dir=ltr | press below-far-right (bottom padding) at (638,197) -> {"a": 28, "f": 28, "d": "forward", "focused": true}
+ta dir=ltr | press beside line 2, far right (padding) at (638,106) -> {"a": 17, "f": 17, "d": "forward", "focused": true}
+ta dir=ltr | press beside line 2, far left (padding) at (24,106) -> {"a": 9, "f": 9, "d": "forward", "focused": true}
+ta dir=ltr | press inside line 2 near its start at (32,106) -> {"a": 9, "f": 9, "d": "forward", "focused": true}
+tb dir=ltr rect=[20, 232, 642, 488] text="line one\nline two\nline three"
+tb dir=ltr | press empty area below the text, middle (60 px under line 3) at (331,370) -> {"a": 28, "f": 28, "d": "forward", "focused": true}
+tb dir=ltr | press empty area below, far left at (24,370) -> {"a": 18, "f": 18, "d": "forward", "focused": true}
+tb dir=ltr | press empty area below, far right at (638,370) -> {"a": 28, "f": 28, "d": "forward", "focused": true}
+tb dir=ltr | press empty area below, middle (130 px under line 3) at (331,440) -> {"a": 28, "f": 28, "d": "forward", "focused": true}
+tb dir=ltr | press beside line 2, far right (padding) at (638,280) -> {"a": 17, "f": 17, "d": "forward", "focused": true}
+tb dir=ltr | press beside line 2, far left (padding) at (24,280) -> {"a": 9, "f": 9, "d": "forward", "focused": true}
+tb dir=ltr | press inside line 2 near its start at (32,280) -> {"a": 9, "f": 9, "d": "forward", "focused": true}
+ed dir=ltr rect=[20, 508, 642, 680] text="line one\nline two\nline three"
+ed dir=ltr | press above-middle (top padding) at (331,523) -> {"a": 8, "f": 8, "focused": true}
+ed dir=ltr | press above-far-left (top padding) at (24,523) -> {"a": 0, "f": 0, "focused": true}
+ed dir=ltr | press above-far-right (top padding) at (638,523) -> {"a": 8, "f": 8, "focused": true}
+ed dir=ltr | press below-middle (bottom padding) at (331,665) -> {"a": 28, "f": 28, "focused": true}
+ed dir=ltr | press below-far-left (bottom padding) at (24,665) -> {"a": 18, "f": 18, "focused": true}
+ed dir=ltr | press below-far-right (bottom padding) at (638,665) -> {"a": 28, "f": 28, "focused": true}
+ed dir=ltr | press beside line 2, far right (padding) at (638,594) -> {"a": 17, "f": 17, "focused": true}
+ed dir=ltr | press beside line 2, far left (padding) at (24,594) -> {"a": 9, "f": 9, "focused": true}
+ed dir=ltr | press inside line 2 near its start at (32,594) -> {"a": 9, "f": 9, "focused": true}
+ta dir=rtl rect=[20, 20, 642, 212] text="line one\nline two\nline three"
+ta dir=rtl | press above-middle (top padding) at (331,35) -> {"a": 8, "f": 8, "d": "forward", "focused": true}
+ta dir=rtl | press above-far-left (top padding) at (24,35) -> {"a": 8, "f": 8, "d": "forward", "focused": true}
+ta dir=rtl | press above-far-right (top padding) at (638,35) -> {"a": 0, "f": 0, "d": "forward", "focused": true}
+ta dir=rtl | press below-middle (bottom padding) at (331,197) -> {"a": 28, "f": 28, "d": "forward", "focused": true}
+ta dir=rtl | press below-far-left (bottom padding) at (24,197) -> {"a": 28, "f": 28, "d": "forward", "focused": true}
+ta dir=rtl | press below-far-right (bottom padding) at (638,197) -> {"a": 18, "f": 18, "d": "forward", "focused": true}
+ta dir=rtl | press beside line 2, far right (padding) at (638,106) -> {"a": 9, "f": 9, "d": "forward", "focused": true}
+ta dir=rtl | press beside line 2, far left (padding) at (24,106) -> {"a": 17, "f": 17, "d": "forward", "focused": true}
+ta dir=rtl | press inside line 2 near its start at (32,106) -> {"a": 17, "f": 17, "d": "forward", "focused": true}
+tb dir=rtl rect=[20, 232, 642, 488] text="line one\nline two\nline three"
+tb dir=rtl | press empty area below the text, middle (60 px under line 3) at (331,370) -> {"a": 28, "f": 28, "d": "forward", "focused": true}
+tb dir=rtl | press empty area below, far left at (24,370) -> {"a": 28, "f": 28, "d": "forward", "focused": true}
+tb dir=rtl | press empty area below, far right at (638,370) -> {"a": 18, "f": 18, "d": "forward", "focused": true}
+tb dir=rtl | press empty area below, middle (130 px under line 3) at (331,440) -> {"a": 28, "f": 28, "d": "forward", "focused": true}
+tb dir=rtl | press beside line 2, far right (padding) at (638,280) -> {"a": 9, "f": 9, "d": "forward", "focused": true}
+tb dir=rtl | press beside line 2, far left (padding) at (24,280) -> {"a": 17, "f": 17, "d": "forward", "focused": true}
+tb dir=rtl | press inside line 2 near its start at (32,280) -> {"a": 17, "f": 17, "d": "forward", "focused": true}
+ed dir=rtl rect=[20, 508, 642, 680] text="line one\nline two\nline three"
+ed dir=rtl | press above-middle (top padding) at (331,523) -> {"a": 8, "f": 8, "focused": true}
+ed dir=rtl | press above-far-left (top padding) at (24,523) -> {"a": 8, "f": 8, "focused": true}
+ed dir=rtl | press above-far-right (top padding) at (638,523) -> {"a": 0, "f": 0, "focused": true}
+ed dir=rtl | press below-middle (bottom padding) at (331,665) -> {"a": 28, "f": 28, "focused": true}
+ed dir=rtl | press below-far-left (bottom padding) at (24,665) -> {"a": 28, "f": 28, "focused": true}
+ed dir=rtl | press below-far-right (bottom padding) at (638,665) -> {"a": 18, "f": 18, "focused": true}
+ed dir=rtl | press beside line 2, far right (padding) at (638,594) -> {"a": 9, "f": 9, "focused": true}
+ed dir=rtl | press beside line 2, far left (padding) at (24,594) -> {"a": 17, "f": 17, "focused": true}
+ed dir=rtl | press inside line 2 near its start at (32,594) -> {"a": 17, "f": 17, "focused": true}
+tb dir=rtl rect=[20, 232, 642, 488] text="السطر الأول\nالسطر الثاني\nالسطر الثالث"
+tb dir=rtl | press empty area below the text, middle (60 px under line 3) at (331,370) -> {"a": 37, "f": 37, "d": "forward", "focused": true}
+tb dir=rtl | press empty area below, far left at (24,370) -> {"a": 37, "f": 37, "d": "forward", "focused": true}
+tb dir=rtl | press empty area below, far right at (638,370) -> {"a": 25, "f": 25, "d": "forward", "focused": true}
+tb dir=rtl | press empty area below, middle (130 px under line 3) at (331,440) -> {"a": 37, "f": 37, "d": "forward", "focused": true}
+tb dir=rtl | press beside line 2, far right (padding) at (638,280) -> {"a": 12, "f": 12, "d": "forward", "focused": true}
+tb dir=rtl | press beside line 2, far left (padding) at (24,280) -> {"a": 24, "f": 24, "d": "forward", "focused": true}
+tb dir=rtl | press inside line 2 near its start at (32,280) -> {"a": 24, "f": 24, "d": "forward", "focused": true}
+ta dir=rtl rect=[20, 20, 642, 212] text="السطر الأول\nالسطر الثاني\nالسطر الثالث"
+ta dir=rtl | press above-middle (top padding) at (331,35) -> {"a": 11, "f": 11, "d": "forward", "focused": true}
+ta dir=rtl | press above-far-left (top padding) at (24,35) -> {"a": 11, "f": 11, "d": "forward", "focused": true}
+ta dir=rtl | press above-far-right (top padding) at (638,35) -> {"a": 0, "f": 0, "d": "forward", "focused": true}
+ta dir=rtl | press below-middle (bottom padding) at (331,197) -> {"a": 37, "f": 37, "d": "forward", "focused": true}
+ta dir=rtl | press below-far-left (bottom padding) at (24,197) -> {"a": 37, "f": 37, "d": "forward", "focused": true}
+ta dir=rtl | press below-far-right (bottom padding) at (638,197) -> {"a": 25, "f": 25, "d": "forward", "focused": true}
+ta dir=rtl | press beside line 2, far right (padding) at (638,106) -> {"a": 12, "f": 12, "d": "forward", "focused": true}
+ta dir=rtl | press beside line 2, far left (padding) at (24,106) -> {"a": 24, "f": 24, "d": "forward", "focused": true}
+ta dir=rtl | press inside line 2 near its start at (32,106) -> {"a": 24, "f": 24, "d": "forward", "focused": true}
+REF397B-OK
+REF397B-END

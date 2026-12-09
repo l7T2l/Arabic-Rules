@@ -1,0 +1,271 @@
+browser: Chrome/158.0.8127.37 (real Chrome on Windows, headless, driven through the DevTools protocol)
+sanity: Ctrl+Right from 0 in 'abc def ghi' -> 4 (4 = Windows editing behaviour)
+
+=== J) double-click at fractions of a letter's width: the selected range ===
+
+  TEXT "I don't know 3.14" dir=ltr
+    i0 "I" : 0.10:[0,2) 0.30:[0,2) 0.45:[0,2) 0.55:[1,2) 0.70:[1,2) 0.90:[1,2)
+    i1 " " : 0.10:[1,2) 0.30:[1,2) 0.45:[1,2) 0.55:[2,8) 0.70:[2,8) 0.90:[2,8)
+    i2 "d" : all fractions -> [2,8) "don't "
+    i3 "o" : all fractions -> [2,8) "don't "
+    i4 "n" : all fractions -> [2,8) "don't "
+    i5 "'" : all fractions -> [2,8) "don't "
+    i6 "t" : 0.10:[2,8) 0.30:[2,8) 0.45:[2,8) 0.55:[7,8) 0.70:[7,8) 0.90:[7,8)
+    i7 " " : 0.10:[7,8) 0.30:[7,8) 0.45:[7,8) 0.55:[8,13) 0.70:[8,13) 0.90:[8,13)
+    i8 "k" : all fractions -> [8,13) "know "
+    i9 "n" : all fractions -> [8,13) "know "
+    i10 "o" : all fractions -> [8,13) "know "
+    i11 "w" : 0.10:[8,13) 0.30:[8,13) 0.45:[8,13) 0.55:[12,13) 0.70:[12,13) 0.90:[12,13)
+    i12 " " : 0.10:[12,13) 0.30:[12,13) 0.45:[12,13) 0.55:[13,17) 0.70:[13,17) 0.90:[13,17)
+    i13 "3" : all fractions -> [13,17) "3.14"
+    i14 "." : all fractions -> [13,17) "3.14"
+    i15 "1" : all fractions -> [13,17) "3.14"
+    i16 "4" : all fractions -> [13,17) "3.14"
+
+  TEXT "say U.S.A now" dir=ltr
+    i0 "s" : all fractions -> [0,4) "say "
+    i1 "a" : all fractions -> [0,4) "say "
+    i2 "y" : 0.10:[0,4) 0.30:[0,4) 0.45:[0,4) 0.55:[3,4) 0.70:[3,4) 0.90:[3,4)
+    i3 " " : 0.10:[3,4) 0.30:[3,4) 0.45:[3,4) 0.55:[4,5) 0.70:[4,5) 0.90:[4,5)
+    i4 "U" : 0.10:[4,5) 0.30:[4,5) 0.45:[4,5) 0.55:[5,6) 0.70:[5,6) 0.90:[5,6)
+    i5 "." : 0.10:[5,6) 0.30:[5,6) 0.45:[5,6) 0.55:[6,7) 0.70:[6,7) 0.90:[6,7)
+    i6 "S" : 0.10:[6,7) 0.30:[6,7) 0.45:[6,7) 0.55:[7,8) 0.70:[7,8) 0.90:[7,8)
+    i7 "." : 0.10:[7,8) 0.30:[7,8) 0.45:[7,8) 0.55:[8,10) 0.70:[8,10) 0.90:[8,10)
+    i8 "A" : 0.10:[8,10) 0.30:[8,10) 0.45:[8,10) 0.55:[9,10) 0.70:[9,10) 0.90:[9,10)
+    i9 " " : 0.10:[9,10) 0.30:[9,10) 0.45:[9,10) 0.55:[10,13) 0.70:[10,13) 0.90:[10,13)
+    i10 "n" : all fractions -> [10,13) "now"
+    i11 "o" : all fractions -> [10,13) "now"
+    i12 "w" : all fractions -> [10,13) "now"
+
+  TEXT "مرحبا، كيفك؟ تمام." dir=rtl
+    i0 "م" : all fractions -> [0,5) "مرحبا"
+    i1 "ر" : all fractions -> [0,5) "مرحبا"
+    i2 "ح" : all fractions -> [0,5) "مرحبا"
+    i3 "ب" : all fractions -> [0,5) "مرحبا"
+    i4 "ا" : 0.10:[5,7) 0.30:[5,7) 0.45:[5,7) 0.55:[0,5) 0.70:[0,5) 0.90:[0,5)
+    i5 "،" : 0.10:[6,7) 0.30:[6,7) 0.45:[6,7) 0.55:[5,7) 0.70:[5,7) 0.90:[5,7)
+    i6 " " : 0.10:[7,11) 0.30:[7,11) 0.45:[7,11) 0.55:[6,7) 0.70:[6,7) 0.90:[6,7)
+    i7 "ك" : all fractions -> [7,11) "كيفك"
+    i8 "ي" : all fractions -> [7,11) "كيفك"
+    i9 "ف" : all fractions -> [7,11) "كيفك"
+    i10 "ك" : 0.10:[11,13) 0.30:[11,13) 0.45:[11,13) 0.55:[7,11) 0.70:[7,11) 0.90:[7,11)
+    i11 "؟" : 0.10:[12,13) 0.30:[12,13) 0.45:[12,13) 0.55:[11,13) 0.70:[11,13) 0.90:[11,13)
+    i12 " " : 0.10:[13,17) 0.30:[13,17) 0.45:[13,17) 0.55:[12,13) 0.70:[12,13) 0.90:[12,13)
+    i13 "ت" : all fractions -> [13,17) "تمام"
+    i14 "م" : all fractions -> [13,17) "تمام"
+    i15 "ا" : all fractions -> [13,17) "تمام"
+    i16 "م" : 0.10:[17,18) 0.30:[17,18) 0.45:[17,18) 0.55:[13,17) 0.70:[13,17) 0.90:[13,17)
+    i17 "." : all fractions -> [17,18) "."
+
+  TEXT "مرحبا World عالم" dir=rtl
+    i0 "م" : all fractions -> [0,6) "مرحبا "
+    i1 "ر" : all fractions -> [0,6) "مرحبا "
+    i2 "ح" : all fractions -> [0,6) "مرحبا "
+    i3 "ب" : all fractions -> [0,6) "مرحبا "
+    i4 "ا" : 0.10:[5,6) 0.30:[5,6) 0.45:[5,6) 0.55:[0,6) 0.70:[0,6) 0.90:[0,6)
+    i5 " " : 0.10:[6,12) 0.30:[6,12) 0.45:[6,12) 0.55:[5,6) 0.70:[5,6) 0.90:[5,6)
+    i6 "W" : 0.10:[11,12) 0.30:[11,12) 0.45:[11,12) 0.55:[6,12) 0.70:[6,12) 0.90:[6,12)
+    i7 "o" : all fractions -> [6,12) "World "
+    i8 "r" : all fractions -> [6,12) "World "
+    i9 "l" : all fractions -> [6,12) "World "
+    i10 "d" : all fractions -> [6,12) "World "
+    i11 " " : 0.10:[12,16) 0.30:[12,16) 0.45:[12,16) 0.55:[11,12) 0.70:[11,12) 0.90:[11,12)
+    i12 "ع" : all fractions -> [12,16) "عالم"
+    i13 "ا" : all fractions -> [12,16) "عالم"
+    i14 "ل" : all fractions -> [12,16) "عالم"
+    i15 "م" : all fractions -> [12,16) "عالم"
+
+  TEXT "www.example.com x" dir=ltr
+    i0 "w" : all fractions -> [0,3) "www"
+    i1 "w" : all fractions -> [0,3) "www"
+    i2 "w" : 0.10:[0,3) 0.30:[0,3) 0.45:[0,3) 0.55:[3,4) 0.70:[3,4) 0.90:[3,4)
+    i3 "." : 0.10:[3,4) 0.30:[3,4) 0.45:[3,4) 0.55:[4,11) 0.70:[4,11) 0.90:[4,11)
+    i4 "e" : all fractions -> [4,11) "example"
+    i5 "x" : all fractions -> [4,11) "example"
+    i6 "a" : all fractions -> [4,11) "example"
+    i7 "m" : all fractions -> [4,11) "example"
+    i8 "p" : all fractions -> [4,11) "example"
+    i9 "l" : all fractions -> [4,11) "example"
+    i10 "e" : 0.10:[4,11) 0.30:[4,11) 0.45:[4,11) 0.55:[11,12) 0.70:[11,12) 0.90:[11,12)
+    i11 "." : 0.10:[11,12) 0.30:[11,12) 0.45:[11,12) 0.55:[12,16) 0.70:[12,16) 0.90:[12,16)
+    i12 "c" : all fractions -> [12,16) "com "
+    i13 "o" : all fractions -> [12,16) "com "
+    i14 "m" : 0.10:[12,16) 0.30:[12,16) 0.45:[12,16) 0.55:[15,16) 0.70:[15,16) 0.90:[15,16)
+    i15 " " : 0.10:[15,16) 0.30:[15,16) 0.45:[15,16) 0.55:[16,17) 0.70:[16,17) 0.90:[16,17)
+    i16 "x" : all fractions -> [16,17) "x"
+PART-J-DONE
+
+=== K) the view follows the caret (320 x 160 px box, 30 lines, right paragraph) ===
+  caret at the end, view at the top, ArrowRight : caret 560 -> [559,559], scrollTop 0 -> 375 (max 380)
+  caret at the end, view at the top, ArrowUp : caret 560 -> [541,541], scrollTop 0 -> 357 (max 380)
+  caret at the end, view at the top, Home : caret 560 -> [542,542], scrollTop 0 -> 375 (max 380)
+  caret at the end, view at the top, End : caret 560 -> [560,560], scrollTop 0 -> 0 (max 380)   <- the view did not move
+  caret at the end, view at the top, Ctrl+ArrowRight : caret 560 -> [553,553], scrollTop 0 -> 375 (max 380)
+  caret at the end, view at the top, Shift+ArrowRight : caret 560 -> [559,560], scrollTop 0 -> 375 (max 380)
+  caret at the end, view at the top, Ctrl+Home : caret 560 -> [0,0], scrollTop 0 -> 0 (max 380)   <- the view did not move
+  caret at the end, view at the top, Ctrl+End : caret 560 -> [560,560], scrollTop 0 -> 0 (max 380)   <- the view did not move
+  caret at the end, view at the top, Delete : caret 560 -> [560,560], scrollTop 0 -> 375 (max 380)
+  caret at the end, view at the top, Ctrl+Backspace : caret 560 -> [553,553], scrollTop 0 -> 375 (max 380)
+  caret at the start, view at the bottom, ArrowLeft : caret 0 -> [1,1], scrollTop 380 -> 4 (max 380)
+  caret at the start, view at the bottom, ArrowDown : caret 0 -> [18,18], scrollTop 380 -> 22 (max 380)
+  caret at the start, view at the bottom, Home : caret 0 -> [0,0], scrollTop 380 -> 380 (max 380)   <- the view did not move
+  caret at the start, view at the bottom, End : caret 0 -> [17,17], scrollTop 380 -> 4 (max 380)
+  caret at the start, view at the bottom, Ctrl+ArrowLeft : caret 0 -> [5,5], scrollTop 380 -> 4 (max 380)
+  caret at the start, view at the bottom, Shift+ArrowLeft : caret 0 -> [0,1], scrollTop 380 -> 4 (max 380)
+  caret at the start, view at the bottom, Ctrl+Home : caret 0 -> [0,0], scrollTop 380 -> 380 (max 380)   <- the view did not move
+  caret at the start, view at the bottom, Ctrl+End : caret 0 -> [560,560], scrollTop 380 -> 380 (max 380)   <- the view did not move
+  caret at the start, view at the bottom, Backspace : caret 0 -> [0,0], scrollTop 380 -> 4 (max 380)
+  caret at the start, view at the bottom, Ctrl+Delete : caret 0 -> [0,0], scrollTop 380 -> 4 (max 380)
+  caret in the middle (280), view at the top, ArrowLeft : caret 280 -> [281,281], scrollTop 0 -> 123 (max 380)
+  caret in the middle (280), view at the top, ArrowUp : caret 280 -> [261,261], scrollTop 0 -> 105 (max 380)
+  caret in the middle (280), view at the top, ArrowDown : caret 280 -> [299,299], scrollTop 0 -> 141 (max 380)
+  caret in the middle (280), view at the top, Ctrl+ArrowDown : caret 280 -> [299,299], scrollTop 0 -> 141 (max 380)
+  caret in the middle (280), view at the top, Ctrl+ArrowUp : caret 280 -> [261,261], scrollTop 0 -> 105 (max 380)
+  typed x at the end, view put back to the top, Ctrl+Z : scrollTop 0 -> 0, caret 560
+  caret at the start, view at the top, Ctrl+A : selection [0,560], scrollTop 0 -> 0
+  a press on the last, partly visible line (view at 9): caret 180, scrollTop 9 -> 9
+PART-K-DONE
+
+=== L) auto-scroll while the button is held outside the box: read on every animation frame ===
+  the box on the page: x[20.0,350.0] y[300.0,470.0] ; scrollHeight 1088 clientHeight 168 ; 60 lines ; the page is 1600 px tall, the browser window 900
+  plain press, 1 px above (start scrollTop 500, selection [617,617]) : frames 51 ; first frame [2, 500, 617, 617] ; last frame [821, 0, 17, 617]
+        scrollTop steps (time:change): 76ms:-22 92ms:-22 108ms:-22 123ms:-22 139ms:-22 156ms:-22 176ms:-22 190ms:-22 209ms:-22 222ms:-22 241ms:-22 258ms:-22 273ms:-22 289ms:-22 308ms:-22 323ms:-22 339ms:-22 355ms:-22 372ms:-22 389ms:-22 406ms:-22 423ms:-22 440ms:-16
+        selection on some frames: 2ms:[617,617]@500 92ms:[503,617]@456 190ms:[351,617]@324 289ms:[218,617]@192 389ms:[89,617]@60 509ms:[17,617]@0 597ms:[17,617]@0 688ms:[17,617]@0 788ms:[17,617]@0
+  plain press, 3 px above (start scrollTop 500, selection [617,617]) : frames 51 ; first frame [1, 500, 617, 617] ; last frame [826, 0, 17, 617]
+        scrollTop steps (time:change): 63ms:-24 77ms:-24 94ms:-24 110ms:-24 127ms:-24 144ms:-24 160ms:-24 178ms:-24 194ms:-24 211ms:-24 227ms:-24 244ms:-24 260ms:-24 277ms:-24 294ms:-24 311ms:-24 327ms:-24 344ms:-24 360ms:-24 377ms:-24 393ms:-20
+        selection on some frames: 1ms:[617,617]@500 94ms:[465,617]@428 194ms:[313,617]@284 294ms:[161,617]@140 393ms:[17,617]@0 493ms:[17,617]@0 595ms:[17,617]@0 693ms:[17,617]@0 793ms:[17,617]@0
+  plain press, 10 px above (start scrollTop 500, selection [617,617]) : frames 50 ; first frame [11, 500, 617, 617] ; last frame [827, 0, 17, 617]
+        scrollTop steps (time:change): 64ms:-31 80ms:-31 95ms:-31 113ms:-31 128ms:-31 145ms:-31 161ms:-31 178ms:-31 195ms:-31 212ms:-31 228ms:-31 245ms:-31 261ms:-31 280ms:-31 295ms:-31 312ms:-31 328ms:-4
+        selection on some frames: 11ms:[617,617]@500 113ms:[408,617]@376 212ms:[218,617]@190 312ms:[35,617]@4 411ms:[17,617]@0 514ms:[17,617]@0 610ms:[17,617]@0 710ms:[17,617]@0 812ms:[17,617]@0
+  plain press, 20 px above (start scrollTop 500, selection [617,617]) : frames 51 ; first frame [1, 500, 617, 617] ; last frame [827, 0, 17, 617]
+        scrollTop steps (time:change): 65ms:-41 78ms:-41 96ms:-41 112ms:-41 129ms:-41 145ms:-41 161ms:-41 178ms:-41 196ms:-41 212ms:-41 231ms:-41 248ms:-41 262ms:-8
+        selection on some frames: 1ms:[617,617]@500 96ms:[408,617]@377 196ms:[161,617]@131 294ms:[17,617]@0 394ms:[17,617]@0 493ms:[17,617]@0 594ms:[17,617]@0 694ms:[17,617]@0 793ms:[17,617]@0
+  plain press, 40 px above (start scrollTop 500, selection [617,617]) : frames 48 ; first frame [2, 500, 617, 617] ; last frame [786, 0, 17, 617]
+        scrollTop steps (time:change): 38ms:-61 54ms:-61 70ms:-61 87ms:-61 103ms:-61 120ms:-61 138ms:-61 153ms:-61 170ms:-12
+        selection on some frames: 2ms:[617,617]@500 103ms:[218,617]@195 203ms:[17,617]@0 303ms:[17,617]@0 403ms:[17,617]@0 504ms:[17,617]@0 603ms:[17,617]@0 702ms:[17,617]@0
+  plain press, 80 px above (start scrollTop 500, selection [617,617]) : frames 48 ; first frame [4, 500, 617, 617] ; last frame [788, 0, 17, 617]
+        scrollTop steps (time:change): 26ms:-18 39ms:-101 55ms:-101 72ms:-101 88ms:-101 104ms:-78
+        selection on some frames: 4ms:[617,617]@500 104ms:[17,617]@0 205ms:[17,617]@0 305ms:[17,617]@0 404ms:[17,617]@0 505ms:[17,617]@0 604ms:[17,617]@0 707ms:[17,617]@0
+  plain press, 150 px above (start scrollTop 500, selection [617,617]) : frames 49 ; first frame [22, 500, 484, 617] ; last frame [813, 500, 370, 617]
+        scrollTop steps (time:change): (none)
+        selection on some frames: 22ms:[484,617]@500 114ms:[370,617]@500 214ms:[370,617]@500 313ms:[370,617]@500 413ms:[370,617]@500 513ms:[370,617]@500 613ms:[370,617]@500 716ms:[370,617]@500 813ms:[370,617]@500
+  plain press, 250 px above (start scrollTop 500, selection [617,617]) : frames 56 ; first frame [7, 500, 617, 617] ; last frame [924, 500, 256, 617]
+        scrollTop steps (time:change): (none)
+        selection on some frames: 7ms:[617,617]@500 124ms:[427,617]@500 243ms:[256,617]@500 357ms:[256,617]@500 475ms:[256,617]@500 590ms:[256,617]@500 708ms:[256,617]@500 825ms:[256,617]@500
+  plain press, 1 px below (start scrollTop 500, selection [617,617]) : frames 50 ; first frame [5, 500, 617, 617] ; last frame [819, 920, 617, 1130]
+        scrollTop steps (time:change): 72ms:+23 87ms:+23 104ms:+23 120ms:+23 137ms:+23 154ms:+23 172ms:+23 188ms:+23 207ms:+23 223ms:+23 240ms:+23 256ms:+23 272ms:+23 287ms:+23 305ms:+23 321ms:+23 368ms:+23 380ms:+23 389ms:+6
+        selection on some frames: 5ms:[617,617]@500 87ms:[617,731]@546 188ms:[617,864]@684 287ms:[617,1016]@822 404ms:[617,1130]@920 502ms:[617,1130]@920 603ms:[617,1130]@920 703ms:[617,1130]@920 802ms:[617,1130]@920
+  plain press, 3 px below (start scrollTop 500, selection [617,617]) : frames 47 ; first frame [12, 500, 617, 655] ; last frame [775, 920, 617, 1130]
+        scrollTop steps (time:change): 29ms:+25 43ms:+25 59ms:+25 76ms:+25 93ms:+25 109ms:+25 126ms:+25 143ms:+25 160ms:+25 177ms:+25 194ms:+25 209ms:+25 227ms:+25 243ms:+25 259ms:+25 276ms:+25 294ms:+20
+        selection on some frames: 12ms:[617,655]@500 93ms:[617,807]@625 177ms:[617,940]@750 259ms:[617,1073]@875 342ms:[617,1130]@920 425ms:[617,1130]@920 509ms:[617,1130]@920 592ms:[617,1130]@920 676ms:[617,1130]@920 758ms:[617,1130]@920
+  plain press, 10 px below (start scrollTop 500, selection [617,617]) : frames 50 ; first frame [1, 500, 617, 617] ; last frame [813, 920, 617, 1130]
+        scrollTop steps (time:change): 51ms:+32 65ms:+32 83ms:+32 99ms:+32 114ms:+32 131ms:+32 149ms:+32 165ms:+32 184ms:+32 197ms:+32 214ms:+32 231ms:+32 247ms:+32 264ms:+4
+        selection on some frames: 1ms:[617,617]@500 99ms:[617,807]@628 197ms:[617,1016]@820 297ms:[617,1130]@920 397ms:[617,1130]@920 501ms:[617,1130]@920 596ms:[617,1130]@920 698ms:[617,1130]@920 797ms:[617,1130]@920
+  plain press, 20 px below (start scrollTop 500, selection [617,617]) : frames 49 ; first frame [7, 500, 617, 617] ; last frame [807, 920, 617, 1130]
+        scrollTop steps (time:change): 58ms:+42 74ms:+42 92ms:+42 108ms:+42 125ms:+42 141ms:+42 158ms:+42 176ms:+42 191ms:+42 208ms:+42
+        selection on some frames: 7ms:[617,617]@500 108ms:[617,864]@668 208ms:[617,1130]@920 307ms:[617,1130]@920 407ms:[617,1130]@920 507ms:[617,1130]@920 607ms:[617,1130]@920 706ms:[617,1130]@920 807ms:[617,1130]@920
+  plain press, 40 px below (start scrollTop 500, selection [617,617]) : frames 49 ; first frame [1, 500, 617, 617] ; last frame [790, 920, 617, 1130]
+        scrollTop steps (time:change): 44ms:+62 59ms:+62 76ms:+62 92ms:+62 110ms:+62 125ms:+62 142ms:+48
+        selection on some frames: 1ms:[617,617]@500 92ms:[617,940]@748 191ms:[617,1130]@920 291ms:[617,1130]@920 390ms:[617,1130]@920 491ms:[617,1130]@920 592ms:[617,1130]@920 690ms:[617,1130]@920 790ms:[617,1130]@920
+  plain press, 80 px below (start scrollTop 500, selection [617,617]) : frames 47 ; first frame [19, 520, 617, 693] ; last frame [781, 920, 617, 1130]
+        scrollTop steps (time:change): 34ms:+102 52ms:+102 67ms:+102 85ms:+94
+        selection on some frames: 19ms:[617,693]@520 101ms:[617,1130]@920 182ms:[617,1130]@920 265ms:[617,1130]@920 348ms:[617,1130]@920 432ms:[617,1130]@920 515ms:[617,1130]@920 598ms:[617,1130]@920 681ms:[617,1130]@920 765ms:[617,1130]@920
+  plain press, 150 px below (start scrollTop 500, selection [617,617]) : frames 48 ; first frame [2, 500, 617, 617] ; last frame [785, 500, 617, 864]
+        scrollTop steps (time:change): (none)
+        selection on some frames: 2ms:[617,617]@500 102ms:[617,864]@500 202ms:[617,864]@500 302ms:[617,864]@500 401ms:[617,864]@500 501ms:[617,864]@500 601ms:[617,864]@500 702ms:[617,864]@500
+  plain press, 250 px below (start scrollTop 500, selection [617,617]) : frames 49 ; first frame [4, 500, 617, 617] ; last frame [804, 500, 617, 959]
+        scrollTop steps (time:change): (none)
+        selection on some frames: 4ms:[617,617]@500 104ms:[617,959]@500 204ms:[617,959]@500 305ms:[617,959]@500 404ms:[617,959]@500 505ms:[617,959]@500 605ms:[617,959]@500 704ms:[617,959]@500 804ms:[617,959]@500
+  double-click, 10 px above (start scrollTop 500, selection [617,618]) : frames 53 ; first frame [1, 500, 617, 618] ; last frame [854, 0, 17, 618]
+        scrollTop steps (time:change): 76ms:-31 92ms:-31 107ms:-31 123ms:-31 141ms:-31 157ms:-31 173ms:-31 190ms:-31 207ms:-31 223ms:-31 239ms:-31 259ms:-31 272ms:-31 289ms:-31 307ms:-31 327ms:-31 341ms:-4
+        selection on some frames: 1ms:[617,618]@500 92ms:[484,618]@438 190ms:[275,618]@252 289ms:[89,618]@66 388ms:[17,618]@0 487ms:[17,618]@0 587ms:[17,618]@0 687ms:[17,618]@0 788ms:[17,618]@0
+  double-click, 10 px below (start scrollTop 500, selection [617,618]) : frames 48 ; first frame [2, 500, 617, 618] ; last frame [786, 920, 617, 1130]
+        scrollTop steps (time:change): 37ms:+32 53ms:+32 69ms:+32 86ms:+32 104ms:+32 121ms:+32 138ms:+32 155ms:+32 171ms:+32 189ms:+32 204ms:+32 222ms:+32 239ms:+32 254ms:+4
+        selection on some frames: 2ms:[617,618]@500 104ms:[617,846]@660 204ms:[617,1055]@852 302ms:[617,1130]@920 402ms:[617,1130]@920 502ms:[617,1130]@920 602ms:[617,1130]@920 702ms:[617,1130]@920
+  triple-click, 10 px above (start scrollTop 500, selection [599,618]) : frames 49 ; first frame [8, 500, 599, 618] ; last frame [823, 0, 0, 618]
+        scrollTop steps (time:change): 59ms:-31 74ms:-31 91ms:-31 110ms:-31 125ms:-31 142ms:-31 158ms:-31 174ms:-31 192ms:-31 208ms:-31 225ms:-31 242ms:-31 258ms:-31 275ms:-31 292ms:-31 308ms:-31 348ms:-4
+        selection on some frames: 8ms:[599,618]@500 110ms:[390,618]@376 208ms:[200,618]@190 308ms:[18,618]@4 424ms:[0,618]@0 524ms:[0,618]@0 625ms:[0,618]@0 723ms:[0,618]@0 823ms:[0,618]@0
+  triple-click, 10 px below (start scrollTop 500, selection [599,618]) : frames 51 ; first frame [1, 500, 599, 618] ; last frame [828, 920, 599, 1130]
+        scrollTop steps (time:change): 65ms:+32 80ms:+32 97ms:+32 113ms:+32 130ms:+32 146ms:+32 163ms:+32 179ms:+32 196ms:+32 214ms:+32 230ms:+32 246ms:+32 262ms:+32 279ms:+4
+        selection on some frames: 1ms:[599,618]@500 97ms:[599,789]@596 196ms:[599,979]@788 296ms:[599,1130]@920 396ms:[599,1130]@920 494ms:[599,1130]@920 595ms:[599,1130]@920 695ms:[599,1130]@920 794ms:[599,1130]@920
+  plain press, pointer INSIDE the box, -2 px above (start scrollTop 500, selection [617,617]) : frames 49 ; first frame [5, 500, 617, 617] ; last frame [805, 0, 17, 617]
+        scrollTop steps (time:change): 40ms:-19 56ms:-19 72ms:-19 89ms:-19 110ms:-19 122ms:-19 140ms:-19 158ms:-19 172ms:-19 191ms:-19 207ms:-19 224ms:-19 240ms:-19 256ms:-19 277ms:-19 296ms:-19 309ms:-19 324ms:-19 340ms:-19 356ms:-19 373ms:-19 389ms:-19 406ms:-19 422ms:-19 439ms:-19 455ms:-19 473ms:-6
+        selection on some frames: 5ms:[617,617]@500 110ms:[446,617]@405 207ms:[332,617]@291 309ms:[199,617]@177 406ms:[89,617]@63 505ms:[17,617]@0 605ms:[17,617]@0 705ms:[17,617]@0 805ms:[17,617]@0
+  plain press, pointer INSIDE the box, -10 px above (start scrollTop 500, selection [617,617]) : frames 49 ; first frame [4, 500, 617, 617] ; last frame [807, 0, 17, 617]
+        scrollTop steps (time:change): 39ms:-11 55ms:-11 73ms:-11 88ms:-11 105ms:-11 122ms:-11 138ms:-11 155ms:-11 172ms:-11 189ms:-11 205ms:-11 222ms:-11 238ms:-11 255ms:-11 271ms:-11 288ms:-11 304ms:-11 322ms:-11 338ms:-11 355ms:-11 371ms:-11 388ms:-11 405ms:-11 421ms:-11 440ms:-11 458ms:-11 472ms:-11 490ms:-11 506ms:-11 522ms:-11 539ms:-11 556ms:-11 573ms:-11 589ms:-11 605ms:-11 625ms:-11 638ms:-11 655ms:-11 672ms:-11 688ms:-11 ...
+        selection on some frames: 4ms:[617,617]@500 105ms:[484,617]@445 205ms:[408,617]@379 304ms:[351,617]@313 405ms:[275,617]@247 506ms:[199,617]@181 605ms:[143,617]@115 705ms:[71,617]@49 807ms:[17,617]@0
+  plain press, pointer INSIDE the box, -25 px above (start scrollTop 500, selection [617,617]) : frames 47 ; first frame [11, 500, 579, 617] ; last frame [773, 500, 541, 617]
+        scrollTop steps (time:change): (none)
+        selection on some frames: 11ms:[579,617]@500 91ms:[541,617]@500 176ms:[541,617]@500 257ms:[541,617]@500 340ms:[541,617]@500 423ms:[541,617]@500 507ms:[541,617]@500 591ms:[541,617]@500 674ms:[541,617]@500 756ms:[541,617]@500
+  plain press, pointer 30 px LEFT of the box at mid height: first [4, 500, 617, 617] last [520, 500, 617, 617]
+PART-L-DONE
+
+=== M) Ctrl+arrows: words that end with a mark, digits with separators, emoji ===
+
+  TEXT "لِإِخْوَانِهِ% تم" codes: 0644 0650 0625 0650 062E 0652 0648 064E 0627 0646 0650 0647 0650 0025 0020 062A 0645
+    dir=rtl Ctrl+Left from 0 : 15 17
+    dir=rtl Ctrl+Right from 17 : 15 13 0
+    dir=ltr Ctrl+Right from 0 : 15 17
+    dir=ltr Ctrl+Left from 17 : 15 13 0
+    Ctrl+Backspace : p0:[0,0) p1:[0,2) p2:[0,2) p3:[0,4) p4:[0,4) p5:[0,6) p6:[0,6) p7:[0,8) p8:[0,8) p9:[0,9) p10:[0,11) p11:[0,11) p12:[0,13) p13:[0,13) p14:[13,14) p15:[13,15) p16:[15,16) p17:[15,17)
+    Ctrl+Delete : p0:[0,15) p1:[1,14) p2:[2,15) p3:[3,14) p4:[4,15) p5:[5,14) p6:[6,15) p7:[7,14) p8:[8,15) p9:[9,15) p10:[10,14) p11:[11,15) p12:[12,14) p13:[13,15) p14:[14,15) p15:[15,17) p16:[16,17) p17:[17,17)
+
+  TEXT "كتابٌ، قلمٌ. تم" codes: 0643 062A 0627 0628 064C 060C 0020 0642 0644 0645 064C 002E 0020 062A 0645
+    dir=rtl Ctrl+Left from 0 : 7 13 15
+    dir=rtl Ctrl+Right from 15 : 13 11 7 5 0
+    dir=ltr Ctrl+Right from 0 : 7 13 15
+    dir=ltr Ctrl+Left from 15 : 13 11 7 5 0
+    Ctrl+Backspace : p0:[0,0) p1:[0,1) p2:[0,2) p3:[0,3) p4:[0,5) p5:[0,5) p6:[5,6) p7:[5,7) p8:[7,8) p9:[7,9) p10:[7,11) p11:[7,11) p12:[11,12) p13:[11,13) p14:[13,14) p15:[13,15)
+    Ctrl+Delete : p0:[0,7) p1:[1,7) p2:[2,7) p3:[3,7) p4:[4,6) p5:[5,7) p6:[6,7) p7:[7,13) p8:[8,13) p9:[9,13) p10:[10,12) p11:[11,13) p12:[12,13) p13:[13,15) p14:[14,15) p15:[15,15)
+
+  TEXT "كتاب، قلم. تم" codes: 0643 062A 0627 0628 060C 0020 0642 0644 0645 002E 0020 062A 0645
+    dir=rtl Ctrl+Left from 0 : 4 6 9 11 13
+    dir=rtl Ctrl+Right from 13 : 11 9 6 4 0
+    dir=ltr Ctrl+Right from 0 : 4 6 9 11 13
+    dir=ltr Ctrl+Left from 13 : 11 9 6 4 0
+    Ctrl+Backspace : p0:[0,0) p1:[0,1) p2:[0,2) p3:[0,3) p4:[0,4) p5:[4,5) p6:[4,6) p7:[6,7) p8:[6,8) p9:[6,9) p10:[9,10) p11:[9,11) p12:[11,12) p13:[11,13)
+    Ctrl+Delete : p0:[0,4) p1:[1,4) p2:[2,4) p3:[3,4) p4:[4,6) p5:[5,6) p6:[6,9) p7:[7,9) p8:[8,9) p9:[9,11) p10:[10,11) p11:[11,13) p12:[12,13) p13:[13,13)
+
+  TEXT "café, résumé! ok" codes: 0063 0061 0066 00E9 002C 0020 0072 0065 0301 0073 0075 006D 0065 0301 0021 0020 006F 006B
+    dir=rtl Ctrl+Left from 0 : 4 6 16 18
+    dir=rtl Ctrl+Right from 18 : 16 14 6 4 0
+    dir=ltr Ctrl+Right from 0 : 4 6 16 18
+    dir=ltr Ctrl+Left from 18 : 16 14 6 4 0
+    Ctrl+Backspace : p0:[0,0) p1:[0,1) p2:[0,2) p3:[0,3) p4:[0,4) p5:[4,5) p6:[4,6) p7:[6,7) p8:[6,9) p9:[6,9) p10:[6,10) p11:[6,11) p12:[6,12) p13:[6,14) p14:[6,14) p15:[14,15) p16:[14,16) p17:[16,17) p18:[16,18)
+    Ctrl+Delete : p0:[0,4) p1:[1,4) p2:[2,4) p3:[3,4) p4:[4,6) p5:[5,6) p6:[6,16) p7:[7,16) p8:[8,15) p9:[9,16) p10:[10,16) p11:[11,16) p12:[12,16) p13:[13,15) p14:[14,16) p15:[15,16) p16:[16,18) p17:[17,18) p18:[18,18)
+
+  TEXT "١٬٥٠٠ ٣٫٥ 1,500 3.5 12:30" codes: 0661 066C 0665 0660 0660 0020 0663 066B 0665 0020 0031 002C 0035 0030 0030 0020 0033 002E 0035 0020 0031 0032 003A 0033 0030
+    dir=rtl Ctrl+Left from 0 : 6 10 16 20 22 23 25
+    dir=rtl Ctrl+Right from 25 : 23 22 20 16 10 6 0
+    dir=ltr Ctrl+Right from 0 : 6 10 16 20 22 23 25
+    dir=ltr Ctrl+Left from 25 : 23 22 20 16 10 6 0
+    Ctrl+Backspace : p0:[0,0) p1:[0,1) p2:[0,2) p3:[0,3) p4:[0,4) p5:[0,5) p6:[0,6) p7:[6,7) p8:[6,8) p9:[6,9) p10:[6,10) p11:[10,11) p12:[10,12) p13:[10,13) p14:[10,14) p15:[10,15) p16:[10,16) p17:[16,17) p18:[16,18) p19:[16,19) p20:[16,20) p21:[20,21) p22:[20,22) p23:[22,23) p24:[23,24) p25:[23,25)
+    Ctrl+Delete : p0:[0,6) p1:[1,6) p2:[2,6) p3:[3,6) p4:[4,6) p5:[5,6) p6:[6,10) p7:[7,10) p8:[8,10) p9:[9,10) p10:[10,16) p11:[11,16) p12:[12,16) p13:[13,16) p14:[14,16) p15:[15,16) p16:[16,20) p17:[17,20) p18:[18,20) p19:[19,20) p20:[20,22) p21:[21,22) p22:[22,23) p23:[23,25) p24:[24,25) p25:[25,25)
+
+  TEXT "هلا❤️تمام 😀😀 ok" codes: 0647 0644 0627 2764 FE0F 062A 0645 0627 0645 0020 1F600 1F600 0020 006F 006B
+    dir=rtl Ctrl+Left from 0 : 3 5 10 15 17
+    dir=rtl Ctrl+Right from 17 : 15 10 5 3 0
+    dir=ltr Ctrl+Right from 0 : 3 5 10 15 17
+    dir=ltr Ctrl+Left from 17 : 15 10 5 3 0
+    Ctrl+Backspace : p0:[0,0) p1:[0,1) p2:[0,2) p3:[0,3) p4:[3,5) p5:[3,5) p6:[5,6) p7:[5,7) p8:[5,8) p9:[5,9) p10:[5,10) p11:[10,12) p12:[10,12) p13:[10,14) p14:[10,14) p15:[10,15) p16:[15,16) p17:[15,17)
+    Ctrl+Delete : p0:[0,3) p1:[1,3) p2:[2,3) p3:[3,5) p4:[4,9) p5:[5,10) p6:[6,10) p7:[7,10) p8:[8,10) p9:[9,10) p10:[10,15) p11:[11,14) p12:[12,15) p13:[13,14) p14:[14,15) p15:[15,17) p16:[16,17) p17:[17,17)
+
+  TEXT "a‌b مي‌خواهم x" codes: 0061 200C 0062 0020 0645 064A 200C 062E 0648 0627 0647 0645 0020 0078
+    dir=rtl Ctrl+Left from 0 : 4 13 14
+    dir=rtl Ctrl+Right from 14 : 13 4 0
+    dir=ltr Ctrl+Right from 0 : 4 13 14
+    dir=ltr Ctrl+Left from 14 : 13 4 0
+    Ctrl+Backspace : p0:[0,0) p1:[0,2) p2:[0,2) p3:[0,3) p4:[0,4) p5:[4,5) p6:[4,7) p7:[4,7) p8:[4,8) p9:[4,9) p10:[4,10) p11:[4,11) p12:[4,12) p13:[4,13) p14:[13,14)
+    Ctrl+Delete : p0:[0,4) p1:[1,3) p2:[2,4) p3:[3,4) p4:[4,13) p5:[5,13) p6:[6,12) p7:[7,13) p8:[8,13) p9:[9,13) p10:[10,13) p11:[11,13) p12:[12,13) p13:[13,14) p14:[14,14)
+
+  TEXT "مرحبا...كيفك ?! تم" codes: 0645 0631 062D 0628 0627 002E 002E 002E 0643 064A 0641 0643 0020 003F 0021 0020 062A 0645
+    dir=rtl Ctrl+Left from 0 : 5 8 13 16 18
+    dir=rtl Ctrl+Right from 18 : 16 13 8 5 0
+    dir=ltr Ctrl+Right from 0 : 5 8 13 16 18
+    dir=ltr Ctrl+Left from 18 : 16 13 8 5 0
+    Ctrl+Backspace : p0:[0,0) p1:[0,1) p2:[0,2) p3:[0,3) p4:[0,4) p5:[0,5) p6:[5,6) p7:[5,7) p8:[5,8) p9:[8,9) p10:[8,10) p11:[8,11) p12:[8,12) p13:[8,13) p14:[13,14) p15:[13,15) p16:[13,16) p17:[16,17) p18:[16,18)
+    Ctrl+Delete : p0:[0,5) p1:[1,5) p2:[2,5) p3:[3,5) p4:[4,5) p5:[5,8) p6:[6,8) p7:[7,8) p8:[8,13) p9:[9,13) p10:[10,13) p11:[11,13) p12:[12,13) p13:[13,16) p14:[14,16) p15:[15,16) p16:[16,18) p17:[17,18) p18:[18,18)
+PART-M-DONE
+
+C403B-OK
+C403B-END

@@ -1,0 +1,201 @@
+browser: Chrome/157.0.8103.79 (real Chrome on Windows, headless, driven through the DevTools protocol)
+
+CASE B1 TAB + fatha + beh (a control character before a mark) | text codes: 0009 064E 0628 | utf16 len=3
+  Delete el=ta dir=rtl : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=ta dir=ltr : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=rtl : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=ltr : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+
+CASE B2 LRM + fatha + beh | text codes: 200E 064E 0628 | utf16 len=3
+  Delete el=ta dir=rtl : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=ta dir=ltr : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=rtl : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=ltr : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+
+CASE B3 ALM + fatha + beh | text codes: 061C 064E 0628 | utf16 len=3
+  Delete el=ta dir=rtl : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=ta dir=ltr : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=rtl : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=ltr : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+
+CASE B4 ZWSP + fatha + beh | text codes: 200B 064E 0628 | utf16 len=3
+  Delete el=ta dir=rtl : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=ta dir=ltr : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=rtl : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=ltr : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[2,3)c2
+
+CASE B5 beh, newline, fatha + kasra, teh (two marks after a line break) | text codes: 0628 000A 064E 0650 062A | utf16 len=5
+  Delete el=ta dir=rtl : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-2[2,4)c2 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=ta dir=ltr : p0:-1[0,1)c0 p1:-1[1,2)c1 p2:-2[2,4)c2 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[1,2)c1 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+
+CASE B6 beh + fatha + ZWJ + kasra, teh (a joiner between two marks) | text codes: 0628 064E 200D 0650 062A | utf16 len=5
+  Delete el=ta dir=rtl : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=ta dir=ltr : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=inp dir=rtl : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=inp dir=ltr : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+
+CASE B7 beh + ZWNJ + fatha + ZWNJ, teh | text codes: 0628 200C 064E 200C 062A | utf16 len=5
+  Delete el=ta dir=rtl : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=ta dir=ltr : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=inp dir=rtl : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=inp dir=ltr : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+
+CASE B8 beh + 08CA (Arabic small high farsi yeh, Unicode 14), teh | text codes: 0628 08CA 062A | utf16 len=3
+  Delete el=ta dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=ta dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+
+CASE B9 06DD (end of ayah, a prepend sign) + digit 1 + beh | text codes: 06DD 0031 0628 | utf16 len=3
+  Delete el=ta dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2
+  Delete el=ta dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2
+  Delete el=inp dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2
+  Delete el=inp dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2
+
+CASE B10 06DD + Arabic-Indic digit 1 + beh | text codes: 06DD 0661 0628 | utf16 len=3
+  Delete el=ta dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2
+  Delete el=ta dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2
+  Delete el=inp dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2
+  Delete el=inp dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2
+
+CASE B11 digit 1 + fatha + beh ; then full stop + fatha | text codes: 0031 064E 0628 002E 064E | utf16 len=5
+  Delete el=ta dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-2[3,5)c3 p4:-0[4,4)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2 p4:-1[4,5)c4 p5:-1[4,5)c4
+  Delete el=ta dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-2[3,5)c3 p4:-0[4,4)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2 p4:-1[4,5)c4 p5:-1[4,5)c4
+  Delete el=inp dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-2[3,5)c3 p4:-0[4,4)c4 p5:-0[5,5)c5
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2 p4:-1[4,5)c4 p5:-1[4,5)c4
+  Delete el=inp dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-2[3,5)c3 p4:-0[4,4)c4 p5:-0[5,5)c5
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2 p4:-1[4,5)c4 p5:-1[4,5)c4
+
+CASE B12 beh + fatha + RLM + teh (a control character after the marks) | text codes: 0628 064E 200F 062A | utf16 len=4
+  Delete el=ta dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=ta dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=inp dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=inp dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2 p4:-1[3,4)c3
+
+CASE B13 beh + ZWNJ + ZWNJ + teh (two joiners) | text codes: 0628 200C 200C 062A | utf16 len=4
+  Delete el=ta dir=rtl : p0:-3[0,3)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=ta dir=ltr : p0:-3[0,3)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=inp dir=rtl : p0:-3[0,3)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=inp dir=ltr : p0:-3[0,3)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+
+CASE B14 two orphan marks first (fatha + kasra), then beh | text codes: 064E 0650 0628 | utf16 len=3
+  Delete el=ta dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=ta dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+
+CASE B15 beh + fatha + ZWNJ + fatha, teh (marks, a joiner, marks) | text codes: 0628 064E 200C 064E 062A | utf16 len=5
+  Delete el=ta dir=rtl : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=ta dir=ltr : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=inp dir=rtl : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=inp dir=ltr : p0:-4[0,4)c0 p1:-1[4,5)c4 p2:-1[4,5)c4 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[3,4)c3 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+
+CASE B16 RLI + beh + fatha + PDI (isolate controls around a marked letter) | text codes: 2067 0628 064E 2069 | utf16 len=4
+  Delete el=ta dir=rtl : p0:-1[0,1)c0 p1:-2[1,3)c1 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[2,3)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=ta dir=ltr : p0:-1[0,1)c0 p1:-2[1,3)c1 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[2,3)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=inp dir=rtl : p0:-1[0,1)c0 p1:-2[1,3)c1 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[2,3)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=inp dir=ltr : p0:-1[0,1)c0 p1:-2[1,3)c1 p2:-1[3,4)c3 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[0,1)c0 p2:-1[2,3)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+
+CASE B17 beh + 0898 (Arabic small high word al-juz, Unicode 14), teh | text codes: 0628 0898 062A | utf16 len=3
+  Delete el=ta dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=ta dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+
+CASE B18 space + ZWNJ + beh (a joiner after a space) | text codes: 0020 200C 0628 | utf16 len=3
+  Delete el=ta dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=ta dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+  Delete el=inp dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-0[3,3)c3
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[2,3)c2
+
+CASE B19 beh + fatha + space + ZWJ + teh | text codes: 0628 064E 0020 200D 062A | utf16 len=5
+  Delete el=ta dir=rtl : p0:-2[0,2)c0 p1:-2[2,4)c2 p2:-2[2,4)c2 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=ta dir=ltr : p0:-2[0,2)c0 p1:-2[2,4)c2 p2:-2[2,4)c2 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=inp dir=rtl : p0:-2[0,2)c0 p1:-2[2,4)c2 p2:-2[2,4)c2 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+  Delete el=inp dir=ltr : p0:-2[0,2)c0 p1:-2[2,4)c2 p2:-2[2,4)c2 p3:-1[4,5)c4 p4:-1[4,5)c4 p5:-0[5,5)c5
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c1 p2:-1[1,2)c1 p3:-1[3,4)c3 p4:-1[3,4)c3 p5:-1[4,5)c4
+
+CASE B20 0600 (Arabic number sign) + Arabic-Indic digits 1 2 + beh | text codes: 0600 0661 0662 0628 | utf16 len=4
+  Delete el=ta dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=ta dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=ta dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=ta dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=inp dir=rtl : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=inp dir=rtl : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+  Delete el=inp dir=ltr : p0:-2[0,2)c0 p1:-1[2,3)c2 p2:-1[2,3)c2 p3:-1[3,4)c3 p4:-0[4,4)c4
+  Backspace el=inp dir=ltr : p0:-0[0,0)c0 p1:-1[1,2)c2 p2:-1[1,2)c2 p3:-1[2,3)c2 p4:-1[3,4)c3
+
+rows=744
+C402DEL2-OK
+C402DEL2-END

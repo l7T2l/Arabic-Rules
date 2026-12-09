@@ -1,0 +1,30 @@
+ArabicRules
+Copyright 2026 Reem (7T2)
+
+Developed by Reem (7T2).
+
+This product is licensed under the Apache License, Version 2.0.
+A copy of the license is in the LICENSE file.
+
+--------------------------------------------------------------------------------
+Unicode data
+
+Some tables in src/ArabicRules/Core.cs (the joining forms of the Arabic letters,
+the character ranges used to decide the direction class of a character, and the
+pairs of mirrored characters) were written to agree with the Unicode Character
+Database. Unicode data is Copyright (c) Unicode, Inc. and is made available
+under the Unicode License v3: https://www.unicode.org/license.txt
+
+--------------------------------------------------------------------------------
+Third-party software
+
+No third-party code is included in this repository.
+
+src/Optional/WindowsIcuBreaks.cs is optional. It calls the ICU library that is
+part of the Windows operating system (icu.dll). The library itself is not
+included here.
+
+The files under docs/chrome-measurements/ are observations of how the Google
+Chrome browser behaves, recorded by the developer from outside the browser.
+They contain no code and no text of the browser. Chrome is a trademark of
+Google LLC. This project is not affiliated with Google and is not endorsed by it.

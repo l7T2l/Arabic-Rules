@@ -1,0 +1,191 @@
+browser: Chrome/158.0.8127.37 (real Chrome on Windows, headless, driven through the DevTools protocol)
+
+=== E1) where the caret is DRAWN at the edges of an opposite-direction run (red caret read from a screenshot) ===
+  --- T1 dir=rtl text="مرحبا World عالم" (0645 0631 062D 0628 0627 0020 0057 006F 0072 006C 0064 0020 0639 0627 0644 0645)
+      glyph x-ranges: 0:[615.53,625] 1:[603.81,615.55] 2:[591.09,603.81] 3:[585.23,591.11] 4:[579.72,585.25] 5:[573.06,579.73] 6:[510.81,533.03] 7:[533.03,546.39] 8:[546.38,554.38] 9:[554.36,559.7] 10:[559.7,573.06] 11:[504.14,510.81] 12:[491.52,504.16] 13:[486.02,491.53] 14:[481.05,486.02] 15:[472.94,481.05]
+      caret x for every offset set by script (offset:x): 0:624 1:615 2:603 3:591 4:585 5:579 6:573 7:533 8:546 9:554 10:559 11:510 12:504 13:491 14:486 15:481 16:472
+      press on first letter of the run, outer 25% ('W'[6] x[510.81,533.03], x=516.4) -> offset 11 ; caret drawn x=510 (y 25..51, 1 px wide)
+      press on last letter of the run, outer 25% ('d'[10] x[559.7,573.06], x=569.7) -> offset 6 ; caret drawn x=573 (y 25..51, 1 px wide)
+      press on first letter of the run, inner 25% ('W'[6] x[510.81,533.03], x=527.5) -> offset 7 ; caret drawn x=533 (y 25..51, 1 px wide)
+      press on last letter of the run, inner 25% ('d'[10] x[559.7,573.06], x=563.0) -> offset 10 ; caret drawn x=559 (y 25..51, 1 px wide)
+      from 5, ArrowLeft -> offset 6 ; caret drawn x=573 (y 25..51, 1 px wide)
+      from 7, ArrowRight -> offset 6 ; caret drawn x=573 (y 25..51, 1 px wide)
+      from 10, ArrowLeft -> offset 11 ; caret drawn x=510 (y 25..51, 1 px wide)
+      from 12, ArrowRight -> offset 11 ; caret drawn x=510 (y 25..51, 1 px wide)
+      type x at offset 11 -> value "مرحبا Worldx عالم" caret 12 ; caret drawn x=498 (y 25..51, 1 px wide) ; the typed x is at x[561.05,573.06]
+      Home -> offset 0 ; caret drawn x=624 (y 25..51, 1 px wide)
+      End -> offset 16 ; caret drawn x=472 (y 25..51, 1 px wide)
+  --- T2 dir=ltr text="abc مرحبا xyz" (0061 0062 0063 0020 0645 0631 062D 0628 0627 0020 0078 0079 007A)
+      glyph x-ranges: 0:[25,38.36] 1:[38.34,51.7] 2:[51.69,63.7] 3:[63.69,70.38] 4:[106.19,115.66] 5:[94.45,106.19] 6:[81.73,94.47] 7:[75.88,81.75] 8:[70.38,75.89] 9:[115.66,122.33] 10:[122.31,134.33] 11:[134.31,146.33] 12:[146.31,158.33]
+      caret x for every offset set by script (offset:x): 0:25 1:38 2:51 3:63 4:70 5:106 6:94 7:81 8:75 9:115 10:122 11:134 12:146 13:158
+      press on first letter of the run, outer 25% ('م'[4] x[106.19,115.66], x=113.3) -> offset 9 ; caret drawn x=115 (y 25..51, 1 px wide)
+      press on last letter of the run, outer 25% ('ا'[8] x[70.38,75.89], x=71.8) -> offset 4 ; caret drawn x=70 (y 25..51, 1 px wide)
+      press on first letter of the run, inner 25% ('م'[4] x[106.19,115.66], x=108.6) -> offset 5 ; caret drawn x=106 (y 25..51, 1 px wide)
+      press on last letter of the run, inner 25% ('ا'[8] x[70.38,75.89], x=74.5) -> offset 8 ; caret drawn x=75 (y 25..51, 1 px wide)
+      from 3, ArrowRight -> offset 4 ; caret drawn x=70 (y 25..51, 1 px wide)
+      from 5, ArrowLeft -> offset 4 ; caret drawn x=70 (y 25..51, 1 px wide)
+      from 8, ArrowRight -> offset 9 ; caret drawn x=115 (y 25..51, 1 px wide)
+      from 10, ArrowLeft -> offset 9 ; caret drawn x=115 (y 25..51, 1 px wide)
+      type x at offset 9 -> value "abc مرحباx xyz" caret 10 ; caret drawn x=127 (y 25..51, 1 px wide) ; the typed x is at x[115.66,127.66]
+      Home -> offset 0 ; caret drawn x=25 (y 25..51, 1 px wide)
+      End -> offset 13 ; caret drawn x=158 (y 25..51, 1 px wide)
+  --- T5 dir=rtl text="عندي 50 ريال" (0639 0646 062F 064A 0020 0035 0030 0020 0631 064A 0627 0644)
+      glyph x-ranges: 0:[612.38,625] 1:[606.52,612.39] 2:[598.42,606.53] 3:[583.09,598.42] 4:[576.44,583.11] 5:[549.73,563.09] 6:[563.08,576.44] 7:[543.05,549.73] 8:[535.72,543.06] 9:[528.39,535.73] 10:[521.06,528.41] 11:[513.75,521.08]
+      caret x for every offset set by script (offset:x): 0:624 1:612 2:606 3:598 4:583 5:576 6:563 7:549 8:543 9:535 10:528 11:521 12:513
+      press on first letter of the run, outer 25% ('5'[5] x[549.73,563.09], x=553.1) -> offset 7 ; caret drawn x=549 (y 25..51, 1 px wide)
+      press on last letter of the run, outer 25% ('0'[6] x[563.08,576.44], x=573.1) -> offset 5 ; caret drawn x=576 (y 25..51, 1 px wide)
+      press on first letter of the run, inner 25% ('5'[5] x[549.73,563.09], x=559.8) -> offset 6 ; caret drawn x=563 (y 25..51, 1 px wide)
+      press on last letter of the run, inner 25% ('0'[6] x[563.08,576.44], x=566.4) -> offset 6 ; caret drawn x=563 (y 25..51, 1 px wide)
+      from 4, ArrowLeft -> offset 5 ; caret drawn x=576 (y 25..51, 1 px wide)
+      from 6, ArrowRight -> offset 5 ; caret drawn x=576 (y 25..51, 1 px wide)
+      from 6, ArrowLeft -> offset 7 ; caret drawn x=549 (y 25..51, 1 px wide)
+      from 8, ArrowRight -> offset 7 ; caret drawn x=549 (y 25..51, 1 px wide)
+      type x at offset 7 -> value "عندي 50x ريال" caret 8 ; caret drawn x=537 (y 25..51, 1 px wide) ; the typed x is at x[564.42,576.44]
+      Home -> offset 0 ; caret drawn x=624 (y 25..51, 1 px wide)
+      End -> offset 12 ; caret drawn x=513 (y 25..51, 1 px wide)
+  --- lines ending with an opposite-direction run: a press beyond the line end, and End
+      ltr paragraph ending with Arabic: "abc مرحبا" ; ink x[25,115.66] ; last char 'ا'[8] x[70.38,75.89]
+         press 60 px beyond the line end (x=175.7) -> offset 9 ; caret drawn x=115 (y 25..51, 1 px wide)
+         End -> offset 9 ; caret drawn x=115 (y 25..51, 1 px wide)
+         offset 9 set by script ; caret drawn x=115 (y 25..51, 1 px wide)
+      ltr paragraph, the smiley sentence: "lol :) مرحبا :( شكرا" ; ink x[25,189.19] ; last char 'ا'[19] x[77.02,81.98]
+         press 60 px beyond the line end (x=249.2) -> offset 20 ; caret drawn x=45 (y 30..46, 2 px wide)
+         End -> offset 20 ; caret drawn x=45 (y 30..46, 2 px wide)
+         offset 20 set by script ; caret drawn x=45 (y 30..46, 1 px wide)
+      rtl paragraph ending with English: "مرحبا World" ; ink x[510.81,625] ; last char 'd'[10] x[559.7,573.06]
+         press 60 px beyond the line end (x=450.8) -> offset 11 ; caret drawn x=510 (y 25..51, 1 px wide)
+         End -> offset 11 ; caret drawn x=510 (y 25..51, 1 px wide)
+         offset 11 set by script ; caret drawn x=510 (y 25..51, 1 px wide)
+      rtl paragraph ending with a number: "عندي 50" ; ink x[549.73,625] ; last char '0'[6] x[563.08,576.44]
+         press 60 px beyond the line end (x=489.7) -> offset 7 ; caret drawn x=549 (y 25..51, 1 px wide)
+         End -> offset 7 ; caret drawn x=549 (y 25..51, 1 px wide)
+         offset 7 set by script ; caret drawn x=549 (y 25..51, 1 px wide)
+PART-E1-DONE
+
+=== E2) heart + U+FE0F: double-click and presses ===
+  rtl text "هلا ❤️ تمام" (0647 0644 0627 0020 2764 FE0F 0020 062A 0645 0627 0645) ; heart at 4 x[560.14,593.11] ; FE0F at 5 x[560.14,593.11]
+     at 10% of the heart (x=563.4): press -> offset 6 ; double-click -> [6,7] = " "
+     at 30% of the heart (x=570.0): press -> offset 6 ; double-click -> [6,7] = " "
+     at 50% of the heart (x=576.6): press -> offset 6 ; double-click -> [6,7] = " "
+     at 70% of the heart (x=583.2): press -> offset 4 ; double-click -> [4,7] = "❤️ "
+     at 90% of the heart (x=589.8): press -> offset 4 ; double-click -> [4,7] = "❤️ "
+  ltr text "ab ❤️ cd" (0061 0062 0020 2764 FE0F 0020 0063 0064) ; heart at 3 x[58.36,91.33] ; FE0F at 4 x[58.36,91.33]
+     at 10% of the heart (x=61.7): press -> offset 3 ; double-click -> [3,6] = "❤️ "
+     at 30% of the heart (x=68.3): press -> offset 3 ; double-click -> [3,6] = "❤️ "
+     at 50% of the heart (x=74.8): press -> offset 5 ; double-click -> [5,6] = " "
+     at 70% of the heart (x=81.4): press -> offset 5 ; double-click -> [5,6] = " "
+     at 90% of the heart (x=88.0): press -> offset 5 ; double-click -> [5,6] = " "
+PART-E2-DONE
+
+=== E3) double-click on numbers with Arabic separators, the curly apostrophe, 1,000 ===
+  "سعر ٣٫٥ ريال" dir=rtl, double-click on '٣'[4]: 30%:[7,8]=" " ; 70%:[4,8]="٣٫٥ "
+  "عدد ١٬٥٠٠ هنا" dir=rtl, double-click on '١'[4]: 30%:[9,10]=" " ; 70%:[4,10]="١٬٥٠٠ "
+  "I don’t know" dir=ltr, double-click on 'd'[2]: 30%:[2,8]="don’t " ; 70%:[2,8]="don’t "
+  "x 1,000 y" dir=ltr, double-click on '1'[2]: 30%:[2,8]="1,000 " ; 70%:[2,8]="1,000 "
+  "x 3.14 y" dir=ltr, double-click on '3'[2]: 30%:[2,7]="3.14 " ; 70%:[2,7]="3.14 "
+  "السعر 1,000 دينار" dir=rtl, double-click on '1'[6]: 30%:[11,12]=" " ; 70%:[6,12]="1,000 "
+  "السعر 3.14 فقط" dir=rtl, double-click on '3'[6]: 30%:[10,11]=" " ; 70%:[6,11]="3.14 "
+PART-E3-DONE
+
+=== E4) a bracket pair outside ASCII (U+2985 / U+2986) against ( ) : glyph order on the line ===
+  dir=rtl ASCII body="abc" : left-to-right index order 15 14 13 12 11 10 7 8 9 6 5 4 3 2 1 0 ; opener index 6 at visual slot 9, closer index 10 at visual slot 5
+  dir=rtl U+2985/2986 body="abc" : left-to-right index order 15 14 13 12 11 10 7 8 9 6 5 4 3 2 1 0 ; opener index 6 at visual slot 9, closer index 10 at visual slot 5
+  dir=rtl U+300C/300D body="abc" : left-to-right index order 15 14 13 12 11 10 7 8 9 6 5 4 3 2 1 0 ; opener index 6 at visual slot 9, closer index 10 at visual slot 5
+  dir=rtl ASCII body="عربي" : left-to-right index order 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0 ; opener index 6 at visual slot 10, closer index 11 at visual slot 5
+  dir=rtl U+2985/2986 body="عربي" : left-to-right index order 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0 ; opener index 6 at visual slot 10, closer index 11 at visual slot 5
+  dir=rtl U+300C/300D body="عربي" : left-to-right index order 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0 ; opener index 6 at visual slot 10, closer index 11 at visual slot 5
+  dir=ltr ASCII body="abc" : left-to-right index order 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 ; opener index 6 at visual slot 6, closer index 10 at visual slot 10
+  dir=ltr U+2985/2986 body="abc" : left-to-right index order 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 ; opener index 6 at visual slot 6, closer index 10 at visual slot 10
+  dir=ltr U+300C/300D body="abc" : left-to-right index order 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 ; opener index 6 at visual slot 6, closer index 10 at visual slot 10
+  dir=ltr ASCII body="عربي" : left-to-right index order 0 1 2 3 4 5 6 10 9 8 7 11 12 13 14 15 16 17 ; opener index 6 at visual slot 6, closer index 11 at visual slot 11
+  dir=ltr U+2985/2986 body="عربي" : left-to-right index order 0 1 2 3 4 5 6 10 9 8 7 11 12 13 14 15 16 17 ; opener index 6 at visual slot 6, closer index 11 at visual slot 11
+  dir=ltr U+300C/300D body="عربي" : left-to-right index order 0 1 2 3 4 5 6 10 9 8 7 11 12 13 14 15 16 17 ; opener index 6 at visual slot 6, closer index 11 at visual slot 11
+PART-E4-DONE
+
+=== E5) dir=auto: paragraph direction with isolates ===
+  Latin first                              0061 0062 0063 0020 0639 0631 0628 064A -> direction ltr
+  Arabic first                             0639 0631 0628 064A 0020 0061 0062 0063 -> direction rtl
+  LRI abc PDI then Arabic                  2066 0061 0062 0063 2069 0020 0639 0631 0628 064A -> direction ltr
+  RLI Arabic PDI then Latin                2067 0639 0631 0628 064A 2069 0020 0061 0062 0063 -> direction rtl
+  FSI abc PDI then Arabic                  2068 0061 0062 0063 2069 0020 0639 0631 0628 064A -> direction ltr
+  LRI with no closer, abc then Arabic      2066 0061 0062 0063 0020 0639 0631 0628 064A -> direction ltr
+  RLE abc PDF then Arabic                  202B 0061 0062 0063 202C 0020 0639 0631 0628 064A -> direction ltr
+  digits then Arabic                       0031 0032 0033 0020 0639 0631 0628 064A -> direction rtl
+  digits then Latin                        0031 0032 0033 0020 0061 0062 0063 -> direction ltr
+PART-E5-DONE
+
+=== E6) arrows / Ctrl+arrows / Up / Down / Ctrl+Up / Ctrl+Down with a selection and no Shift ===
+  dir=ltr text (3 lines of 15): "aaa bbb ccc ddd\neee fff ggg hhh\niii jjj kkk lll"
+     selection [21,26] made forward (anchor 21, focus 26), middle line : Left->[21,21] ; Right->[26,26] ; Ctrl+Left->[24,24] ; Ctrl+Right->[28,28] ; Up->[8,8] ; Down->[46,46] ; Ctrl+Up->[8,8] ; Ctrl+Down->[46,46] ; Home->[16,16] ; End->[31,31]
+     selection [21,26] made backward (anchor 26, focus 21), middle line : Left->[21,21] ; Right->[26,26] ; Ctrl+Left->[20,20] ; Ctrl+Right->[24,24] ; Up->[4,4] ; Down->[41,41] ; Ctrl+Up->[4,4] ; Ctrl+Down->[41,41] ; Home->[16,16] ; End->[31,31]
+     selection [5,21] forward across two lines : Left->[5,5] ; Right->[21,21] ; Ctrl+Left->[20,20] ; Ctrl+Right->[24,24] ; Up->[4,4] ; Down->[41,41] ; Ctrl+Up->[4,4] ; Ctrl+Down->[41,41] ; Home->[16,16] ; End->[31,31]
+     selection [5,21] backward across two lines : Left->[5,5] ; Right->[21,21] ; Ctrl+Left->[4,4] ; Ctrl+Right->[8,8] ; Up->[0,0] ; Down->[22,22] ; Ctrl+Up->[0,0] ; Ctrl+Down->[22,22] ; Home->[0,0] ; End->[15,15]
+  dir=rtl text (3 lines of 15): "ابت ثجح خدذ رزس\nشصض طظع غفق كلم\nنهو ياب تثج حخد"
+     selection [21,26] made forward (anchor 21, focus 26), middle line : Left->[26,26] ; Right->[21,21] ; Ctrl+Left->[28,28] ; Ctrl+Right->[24,24] ; Up->[14,14] ; Down->[47,47] ; Ctrl+Up->[14,14] ; Ctrl+Down->[47,47] ; Home->[16,16] ; End->[31,31]
+     selection [21,26] made backward (anchor 26, focus 21), middle line : Left->[26,26] ; Right->[21,21] ; Ctrl+Left->[24,24] ; Ctrl+Right->[20,20] ; Up->[9,9] ; Down->[42,42] ; Ctrl+Up->[9,9] ; Ctrl+Down->[42,42] ; Home->[16,16] ; End->[31,31]
+     selection [5,21] forward across two lines : Left->[21,21] ; Right->[5,5] ; Ctrl+Left->[24,24] ; Ctrl+Right->[20,20] ; Up->[9,9] ; Down->[42,42] ; Ctrl+Up->[9,9] ; Ctrl+Down->[42,42] ; Home->[16,16] ; End->[31,31]
+     selection [5,21] backward across two lines : Left->[21,21] ; Right->[5,5] ; Ctrl+Left->[8,8] ; Ctrl+Right->[4,4] ; Up->[0,0] ; Down->[18,18] ; Ctrl+Up->[0,0] ; Ctrl+Down->[18,18] ; Home->[0,0] ; End->[15,15]
+PART-E6-DONE
+
+=== E8) does Ctrl+Z bring the caret into view ===
+  own-scroll box: typed x at the END, view then put at the top : scrollTop 0 -> 0 (max 380) ; caret 951 -> 950 ; text length 951 -> 950
+  own-scroll box: typed x at the START, view then put at the bottom : scrollTop 380 -> 380 (max 380) ; caret 1 -> 0 ; text length 951 -> 950
+  own-scroll box: typed x at the END, view left where typing put it : scrollTop 375 -> 375 (max 380) ; caret 951 -> 950 ; text length 951 -> 950
+  growing box in a scrolling panel: typed x at the END, panel then put at the top : panel scrollTop 0 -> 0 (max 289) ; caret 951 -> 950 ; length 951 -> 950
+  growing box in a scrolling panel: typed x at the START, panel then put at the bottom : panel scrollTop 289 -> 289 (max 289) ; caret 1 -> 0 ; length 951 -> 950
+  own-scroll box: redo (Ctrl+Y) with the view at the top : scrollTop 0 -> 0 ; caret 950 -> 951
+PART-E8-DONE
+
+=== E9) drag auto-scroll far outside the box (first moves inside) ===
+  own-scroll box 320x160 on the page x[20.0,350.0] y[20.0,190.0]
+     own-scroll, 40 px above : frames 36 ; scroll 400 -> 0 ; per-frame changes (last ones) [-28, -45, -61, -61, -61, -61, -61, -10]
+     own-scroll, 150 px above : frames 36 ; scroll 400 -> 0 ; per-frame changes (last ones) [-40, -83, -127, -150]
+     own-scroll, 250 px above : frames 37 ; scroll 400 -> 0 ; per-frame changes (last ones) [-65, -65, -133, -137]
+     own-scroll, 400 px above : frames 36 ; scroll 400 -> 0 ; per-frame changes (last ones) [-102, -208, -90]
+     own-scroll, 40 px below : frames 36 ; scroll 400 -> 920 ; per-frame changes (last ones) [46, 62, 62, 62, 62, 62, 62, 59]
+     own-scroll, 150 px below : frames 36 ; scroll 400 -> 920 ; per-frame changes (last ones) [41, 85, 128, 172, 94]
+     own-scroll, 250 px below : frames 36 ; scroll 400 -> 920 ; per-frame changes (last ones) [66, 135, 203, 116]
+     own-scroll, 400 px below : frames 36 ; scroll 400 -> 920 ; per-frame changes (last ones) [103, 210, 207]
+  growing box in a scrolling panel 444x267 on the page x[20.0,466.0] y[420.0,689.0]
+     growing, 40 px above : frames 36 ; scroll 400 -> 0 ; per-frame changes (last ones) [-28, -45, -61, -61, -61, -61, -61, -10]
+     growing, 150 px above : frames 36 ; scroll 400 -> 0 ; per-frame changes (last ones) [-40, -83, -127, -150]
+     growing, 250 px above : frames 36 ; scroll 400 -> 0 ; per-frame changes (last ones) [-65, -133, -202]
+     growing, 400 px above : frames 36 ; scroll 400 -> 0 ; per-frame changes (last ones) [-102, -208, -90]
+     growing, 40 px below : frames 36 ; scroll 400 -> 829 ; per-frame changes (last ones) [30, 46, 62, 62, 62, 62, 62, 30]
+     growing, 150 px below : frames 36 ; scroll 400 -> 829 ; per-frame changes (last ones) [41, 85, 128, 172, 3]
+     growing, 250 px below : frames 36 ; scroll 400 -> 400 ; per-frame changes (last ones) []  <- NO SCROLL
+     growing, 400 px below : frames 36 ; scroll 400 -> 829 ; per-frame changes (last ones) [30, 136, 243, 20]
+PART-E9-DONE
+
+=== E10) a run of six spaces at the wrap point (white-space: pre-wrap, as a textarea) ===
+  dir=ltr text="hello world      again hello" ; width needed up to the end of 'world' = 114.7 ; up to each of the six spaces = [121.4, 128.1, 134.7, 141.4, 148.1, 154.7]
+     box width  117 : lines 2 ; 'world' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'again' starts on L1 at x[25,38.36] (that line's ink x[25,141.11])
+     box width  123 : lines 2 ; 'world' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'again' starts on L1 at x[25,38.36] (that line's ink x[25,141.11])
+     box width  130 : lines 2 ; 'world' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'again' starts on L1 at x[25,38.36] (that line's ink x[25,141.11])
+     box width  137 : lines 2 ; 'world' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'again' starts on L1 at x[25,38.36] (that line's ink x[25,141.11])
+     box width  143 : lines 2 ; 'world' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'again' starts on L1 at x[25,38.36] (that line's ink x[25,141.11])
+     box width  150 : lines 2 ; 'world' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'again' starts on L1 at x[25,38.36] (that line's ink x[25,141.11])
+     box width  157 : lines 2 ; 'world' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'again' starts on L1 at x[25,38.36] (that line's ink x[25,141.11])
+     box width  195 : lines 2 ; 'world' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'again' starts on L1 at x[25,38.36] (that line's ink x[25,141.11])
+  dir=rtl text="مرحبا بالعالم      تمام مرحبا" ; width needed up to the end of 'بالعالم' = 96.3 ; up to each of the six spaces = [103, 109.7, 116.3, 123, 129.7, 136.3]
+     box width   98 : lines 2 ; 'بالعالم' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'تمام' starts on L1 at x[117.13,123] (that line's ink x[42.13,123])
+     box width  105 : lines 2 ; 'بالعالم' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'تمام' starts on L1 at x[124.13,130] (that line's ink x[49.13,130])
+     box width  112 : lines 2 ; 'بالعالم' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'تمام' starts on L1 at x[131.13,137] (that line's ink x[56.13,137])
+     box width  118 : lines 2 ; 'بالعالم' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'تمام' starts on L1 at x[137.13,143] (that line's ink x[62.13,143])
+     box width  125 : lines 2 ; 'بالعالم' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'تمام' starts on L1 at x[144.13,150] (that line's ink x[69.13,150])
+     box width  132 : lines 2 ; 'بالعالم' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'تمام' starts on L1 at x[151.13,157] (that line's ink x[76.13,157])
+     box width  138 : lines 2 ; 'بالعالم' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'تمام' starts on L1 at x[157.13,163] (that line's ink x[82.13,163])
+     box width  176 : lines 2 ; 'بالعالم' ends on L0 ; the six spaces on L0 L0 L0 L0 L0 L0 ; 'تمام' starts on L0 at x[58.8,64.67] (that line's ink x[29.06,201])
+PART-E10-DONE
+
+=== E11) the wheel while the button is held (mouse still) after a plain press / double-click / triple-click ===
+  plain press, button held, wheel deltaY=120 x3 with the mouse still : start scroll 300 sel [338,338] ; after each notch: scroll 420 sel [338,338] | scroll 540 sel [338,338] | scroll 560 sel [338,338] ; after a 1 px move: scroll 560 sel [562,562]
+  plain press, button held, wheel deltaY=-120 x3 with the mouse still : start scroll 300 sel [338,338] ; after each notch: scroll 180 sel [338,338] | scroll 60 sel [338,338] | scroll 0 sel [338,338] ; after a 1 px move: scroll 0 sel [71,71]
+  double-click, button held, wheel deltaY=120 x3 with the mouse still : start scroll 300 sel [334,340] ; after each notch: scroll 420 sel [334,340] | scroll 540 sel [334,340] | scroll 560 sel [334,340] ; after a 1 px move: scroll 560 sel [334,563]
+  double-click, button held, wheel deltaY=-120 x3 with the mouse still : start scroll 300 sel [334,340] ; after each notch: scroll 180 sel [334,340] | scroll 60 sel [334,340] | scroll 0 sel [334,340] ; after a 1 px move: scroll 0 sel [67,339]
+  triple-click, button held, wheel deltaY=120 x3 with the mouse still : start scroll 300 sel [327,343] ; after each notch: scroll 420 sel [327,343] | scroll 540 sel [327,343] | scroll 560 sel [327,343] ; after a 1 px move: scroll 560 sel [327,567]
+  triple-click, button held, wheel deltaY=-120 x3 with the mouse still : start scroll 300 sel [327,343] ; after each notch: scroll 180 sel [327,343] | scroll 60 sel [327,343] | scroll 0 sel [327,343] ; after a 1 px move: scroll 0 sel [60,343]
+PART-E11-DONE
+
+C403E-OK
+C403E-END

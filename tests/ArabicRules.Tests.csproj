@@ -1,0 +1,20 @@
+<!-- Copyright 2026 Reem (7T2) -->
+<!-- Licensed under the Apache License, Version 2.0. See the LICENSE file in the repository root. -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>VectorTool</AssemblyName>
+    <RootNamespace>ArabicRules.Tests</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <StartupObject>ArabicRules.Tests.VectorTool</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\src\ArabicRules\ArabicRules.csproj" />
+    <Compile Include="..\src\Optional\WindowsIcuBreaks.cs" Link="WindowsIcuBreaks.cs" />
+  </ItemGroup>
+
+</Project>
